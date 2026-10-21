@@ -145,7 +145,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-charcoal">
+      <section className="bg-catalog">
         <div className="mx-auto max-w-6xl px-4 py-16 md:px-6">
           <h2 className="font-display text-4xl font-bold">Equipment highlights</h2>
           <p className="mt-3 max-w-3xl text-lg text-muted">

@@ -49,14 +49,10 @@ export default function SalesPage() {
           </ul>
         </div>
       </section>
-      {equipmentGroups.map((group, index) => {
+      {equipmentGroups.map((group) => {
         const items = saleEquipment.filter((item) => item.group === group.title);
         return (
-          <section
-            key={group.id}
-            id={group.id}
-            className={index % 2 === 0 ? "bg-ink" : "bg-slate"}
-          >
+          <section key={group.id} id={group.id} className="bg-catalog">
             <div className="mx-auto max-w-6xl px-4 py-14 md:px-6">
               <h2 className="font-display text-3xl font-bold">{group.title}</h2>
               <p className="mt-3 max-w-3xl text-lg text-muted">{group.description}</p>

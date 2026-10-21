@@ -16,10 +16,7 @@ export function EquipmentCard({ item }: { item: Equipment }) {
         />
       </Link>
       <div className="flex flex-1 flex-col p-5">
-        <p className="text-sm font-semibold tracking-wide text-lime uppercase">
-          {item.category}
-        </p>
-        <h2 className="mt-1 font-display text-2xl font-bold text-text">
+        <h2 className="font-display text-2xl font-bold text-text">
           <Link href={`/equipment/${item.slug}`} className="hover:text-link">
             {item.name}
           </Link>

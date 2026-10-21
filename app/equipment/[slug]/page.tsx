@@ -108,10 +108,7 @@ export default async function EquipmentPage(props: PageProps<"/equipment/[slug]"
               <li className="text-text">{item.name}</li>
             </ol>
           </nav>
-          <p className="mt-4 text-sm font-bold tracking-wide text-lime uppercase">
-            {item.category}
-          </p>
-          <h1 className="mt-2 font-display text-4xl font-bold md:text-5xl">{item.name}</h1>
+          <h1 className="mt-4 font-display text-4xl font-bold md:text-5xl">{item.name}</h1>
           <ul className="mt-4 flex flex-wrap gap-2">
             <li className="rounded-full border border-teal/50 px-3 py-1 text-sm text-link">
               Available to rent
