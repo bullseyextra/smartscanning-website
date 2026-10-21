@@ -55,10 +55,12 @@ body {
 .logo-stage {
   position: relative;
   display: flex;
+  align-self: center;
   align-items: flex-end;
   justify-content: center;
-  min-height: 220px;
-  padding: 12px 0 36px;
+  width: 100%;
+  min-height: 180px;
+  padding: 36px 0 28px;
   perspective: 1100px;
   background: transparent;
 }
@@ -95,18 +97,19 @@ body {
 
 .logo-shadow {
   position: absolute;
-  bottom: 18px;
+  bottom: 8px;
   left: 50%;
-  width: 62%;
-  height: 18px;
+  width: 74%;
+  height: 28px;
   border-radius: 50%;
   background: radial-gradient(
     ellipse at center,
-    rgba(0, 0, 0, 0.72) 0%,
-    rgba(255, 255, 255, 0.14) 46%,
-    rgba(255, 255, 255, 0) 72%
+    rgba(0, 0, 0, 0.95) 0%,
+    rgba(196, 214, 218, 0.55) 38%,
+    rgba(196, 214, 218, 0.16) 62%,
+    rgba(196, 214, 218, 0) 78%
   );
-  filter: blur(1px);
+  filter: blur(2px);
   opacity: 0;
   pointer-events: none;
   transform: translateX(-50%) scaleX(0.22) scaleY(0.7);
@@ -162,8 +165,8 @@ body {
     transform: translateX(-50%) scaleX(0.72) scaleY(0.8);
   }
   100% {
-    opacity: 0.62;
-    transform: translateX(-50%) scaleX(0.9) scaleY(1);
+    opacity: 1;
+    transform: translateX(-50%) scaleX(0.92) scaleY(1);
   }
 }
 
@@ -187,7 +190,7 @@ body {
   }
 
   .logo-shadow {
-    opacity: 0.55 !important;
-    transform: translateX(-50%) scaleX(0.9) scaleY(1) !important;
+    opacity: 1 !important;
+    transform: translateX(-50%) scaleX(0.92) scaleY(1) !important;
   }
 }
