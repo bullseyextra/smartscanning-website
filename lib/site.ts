@@ -13,9 +13,9 @@ export const site = {
   latitude: 49.9112631,
   longitude: -97.0028467,
   youtube: "https://www.youtube.com/@SmartScanningCanada",
-  structureScan: "https://www.structurescan.ca/",
-  mb1call: "https://mb1call.ca/",
-  screeningEagle: "https://www.screeningeagle.com/",
+  structureScan: "https://structurescan.ca",
+  mb1call: "https://mb1call.ca",
+  screeningEagle: "https://www.screeningeagle.com",
 } as const;
 
 export function getSiteUrl() {

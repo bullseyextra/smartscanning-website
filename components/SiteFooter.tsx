@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { YouTubeLink } from "@/components/YouTubeLink";
 import { site } from "@/lib/site";
 
 export function SiteFooter() {
@@ -63,9 +64,7 @@ export function SiteFooter() {
               </a>
             </li>
             <li>
-              <a className="hover:text-lime" href={site.youtube}>
-                YouTube @SmartScanningCanada
-              </a>
+              <YouTubeLink />
             </li>
             <li>
               <a className="hover:text-lime" href={site.structureScan}>

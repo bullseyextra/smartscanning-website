@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { CtaBand } from "@/components/CtaBand";
+import { LogoMark } from "@/components/LogoMark";
+import { YouTubeLink } from "@/components/YouTubeLink";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -15,10 +17,10 @@ export const metadata: Metadata = {
     url: "/about",
     images: [
       {
-        url: "/images/truck-decals.jpg",
-        width: 1600,
-        height: 808,
-        alt: "Smart Scanning service trucks with Built for Professionals graphics",
+        url: "/images/logo.png",
+        width: 2072,
+        height: 450,
+        alt: "Smart Scanning logo",
       },
     ],
   },
@@ -58,18 +60,7 @@ export default function AboutPage() {
               see beneath the surface with confidence.
             </p>
           </div>
-          <figure className="overflow-hidden rounded-2xl border border-white/10">
-            <Image
-              src="/images/truck-decals.jpg"
-              alt="Two Smart Scanning service trucks in a garage, with teal and lime graphics reading Built for Professionals and the Winnipeg address"
-              width={1600}
-              height={808}
-              className="h-auto w-full"
-            />
-            <figcaption className="bg-slate px-4 py-3 text-sm text-muted">
-              Service trucks at the Winnipeg shop, 7 Valde Avenue.
-            </figcaption>
-          </figure>
+          <LogoMark />
         </div>
       </section>
       <section className="bg-slate">
@@ -94,35 +85,70 @@ export default function AboutPage() {
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             <a
               href={site.structureScan}
+              target="_blank"
+              rel="noopener noreferrer"
               className="rounded-2xl border border-white/10 bg-charcoal p-5 hover:border-lime"
             >
-              <h3 className="font-display text-2xl font-bold text-text">Structure Scan Inc.</h3>
+              <Image
+                src="/images/partners/structure-scan.png"
+                alt=""
+                width={1000}
+                height={625}
+                className="h-16 w-auto max-w-full bg-transparent object-contain"
+              />
+              <h3 className="mt-4 font-display text-2xl font-bold text-text">
+                Structure Scan Inc.
+                <span className="sr-only"> (opens in a new tab)</span>
+              </h3>
               <p className="mt-2 text-muted">GPR and utility locating services.</p>
             </a>
             <a
               href={site.mb1call}
+              target="_blank"
+              rel="noopener noreferrer"
               className="rounded-2xl border border-white/10 bg-charcoal p-5 hover:border-lime"
             >
-              <h3 className="font-display text-2xl font-bold text-text">MB1Call</h3>
+              <Image
+                src="/images/partners/mb1call.png"
+                alt=""
+                width={876}
+                height={433}
+                className="h-16 w-auto max-w-full bg-transparent object-contain"
+              />
+              <h3 className="mt-4 font-display text-2xl font-bold text-text">
+                MB1Call
+                <span className="sr-only"> (opens in a new tab)</span>
+              </h3>
               <p className="mt-2 text-muted">Construction marking supplies.</p>
             </a>
             <a
               href={site.screeningEagle}
+              target="_blank"
+              rel="noopener noreferrer"
               className="rounded-2xl border border-white/10 bg-charcoal p-5 hover:border-lime"
             >
-              <h3 className="font-display text-2xl font-bold text-text">Proceq / Screening Eagle</h3>
+              <p className="font-display text-sm font-bold tracking-[0.12em] text-lime uppercase">
+                Authorized Proceq / Screening Eagle dealer
+              </p>
+              <Image
+                src="/images/partners/screening-eagle.png"
+                alt=""
+                width={830}
+                height={800}
+                className="mt-3 h-16 w-auto bg-transparent object-contain"
+              />
+              <h3 className="mt-4 font-display text-2xl font-bold text-text">
+                Screening Eagle
+                <span className="sr-only"> (opens in a new tab)</span>
+              </h3>
               <p className="mt-2 text-muted">
-                Manufacturer of the NDT equipment we rent and sell. Their site lists the
-                wider product range.
+                Manufacturer of the Proceq NDT equipment we rent and sell. Their site
+                lists the wider product range.
               </p>
             </a>
           </div>
-          <p className="mt-8 text-muted">
-            Field notes and instrument videos are on the{" "}
-            <a className="text-link hover:text-lime" href={site.youtube}>
-              Smart Scanning Canada YouTube channel
-            </a>
-            .
+          <p className="mt-8 flex flex-wrap items-center gap-2 text-muted">
+            Field notes and instrument videos are on <YouTubeLink />
           </p>
         </div>
       </section>
