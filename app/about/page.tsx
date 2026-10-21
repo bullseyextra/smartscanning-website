@@ -53,8 +53,8 @@ export default function AboutPage() {
               guidance so a subsurface investigation starts with the right tool.
             </p>
             <p>
-              The rental fleet and the GP sales list are there for short jobs and for
-              crews who want the instrument full time. Either way, the aim is the same:
+              The same lineup is available to rent for a short job or to buy for a crew
+              that wants the instrument full time. Either way, the aim is the same:
               see beneath the surface with confidence.
             </p>
           </div>

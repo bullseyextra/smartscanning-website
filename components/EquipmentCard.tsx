@@ -33,7 +33,7 @@ export function EquipmentCard({ item }: { item: Equipment }) {
           ) : null}
           {item.sale ? (
             <li className="rounded-full border border-lime/50 px-3 py-1 text-sm text-lime">
-              Sale
+              Buy
             </li>
           ) : null}
         </ul>

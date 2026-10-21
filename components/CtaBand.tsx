@@ -17,10 +17,10 @@ export function CtaBand({
         </div>
         <div className="flex flex-col gap-3 sm:flex-row">
           <Link
-            href="/contact?intent=rental"
+            href="/contact"
             className="inline-flex items-center justify-center rounded-full bg-lime px-5 py-3 font-semibold text-ink hover:bg-lime/90"
           >
-            Request a rental quote
+            Request a quote
           </Link>
           <a
             href={`tel:${site.phoneTel}`}

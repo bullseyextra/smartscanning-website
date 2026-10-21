@@ -19,7 +19,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-white/10 bg-ink/95 backdrop-blur">
       <div className="hidden bg-charcoal text-sm text-muted md:block">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-2">
-          <p>Built for Professionals · Canada-wide Proceq NDT rentals and sales</p>
+          <p>Built for Professionals · Rent or buy the full Proceq lineup, Canada-wide</p>
           <p>
             <a className="text-link hover:text-lime" href={`tel:${site.phoneTel}`}>
               {site.phoneDisplay}

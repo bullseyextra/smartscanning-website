@@ -15,8 +15,8 @@ export function SiteFooter() {
             className="h-12 w-auto bg-transparent"
           />
           <p className="mt-4 max-w-md">
-            Canada&apos;s exclusive source for authorized Proceq NDT rentals. Where you
-            need it. When you need it.
+            Canada&apos;s exclusive source for authorized Proceq NDT rentals. The full
+            lineup is available to rent or buy. Where you need it. When you need it.
           </p>
           <address className="mt-4 not-italic">
             {site.street}

@@ -6,8 +6,8 @@ import { equipment } from "@/lib/equipment";
 import { site } from "@/lib/site";
 
 const intents = [
-  { value: "rental", label: "Rental quote" },
-  { value: "sale", label: "Sales inquiry" },
+  { value: "rental", label: "Rent" },
+  { value: "sale", label: "Buy" },
   { value: "training", label: "Training and guidance" },
   { value: "general", label: "General question" },
 ] as const;
@@ -127,7 +127,6 @@ export function InquiryForm() {
           {equipment.map((item) => (
             <option key={item.slug} value={item.slug}>
               {item.name}
-              {item.sale ? "" : " (rental)"}
             </option>
           ))}
         </select>

@@ -7,12 +7,12 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact Smart Scanning",
   description:
-    "Request a Proceq rental quote from Smart Scanning Canada. Call (204) 777-6590, email info@smartscanning.ca, or visit 7 Valde Avenue, Winnipeg MB R2C 2K8.",
+    "Request a Proceq rent or buy quote from Smart Scanning Canada. Call (204) 777-6590, email info@smartscanning.ca, or visit 7 Valde Avenue, Winnipeg MB R2C 2K8.",
   alternates: { canonical: "/contact" },
   openGraph: {
     title: "Contact Smart Scanning Canada",
     description:
-      "Rental quotes and equipment questions for authorized Proceq NDT gear. Winnipeg office, Canada-wide delivery.",
+      "Rent or buy quotes for the full authorized Proceq lineup. Winnipeg office, Canada-wide delivery.",
     url: "/contact",
   },
 };
@@ -39,7 +39,10 @@ export default function ContactPage() {
       <section className="bg-ink">
         <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 md:grid-cols-5 md:px-6">
           <div className="md:col-span-3">
-            <h2 className="font-display text-3xl font-bold">Request a rental quote</h2>
+            <h2 className="font-display text-3xl font-bold">Request a quote</h2>
+            <p className="mt-2 text-muted">
+              Choose rent or buy for any instrument in the lineup.
+            </p>
             <div className="mt-6 rounded-2xl border border-white/10 bg-slate p-5 md:p-6">
               <Suspense fallback={<p className="text-muted">Loading the inquiry form…</p>}>
                 <InquiryForm />

@@ -175,7 +175,7 @@ export const equipment: Equipment[] = [
     paragraphs: [
       "The GP8100 is a portable concrete GPR array for crews who need to cover width quickly and still collect dense data. Smart Scanning describes it as a highly productive unit for object detection and superior data collection.",
       "A superline scan shows objects across the array in one view, so a single pass can replace several overlapping lines. Area scans use a flexible grid. The display is a compatible Apple iPad.",
-      "The GP8100 is in the rental fleet and on the sales list. Ask Winnipeg for availability before you book a deck, slab, or parking-garage program.",
+      "Smart Scanning rents and sells the GP8100. Ask Winnipeg for availability before you book a deck, slab, or parking-garage program.",
     ],
     highlights: [
       "Large scan width, high scan rate, and strong penetration for an array of this size",
@@ -324,12 +324,12 @@ export const equipment: Equipment[] = [
     summary:
       "Stepped-frequency utility GPR for locating buried utilities and mapping subsurface features in real time.",
     metaDescription:
-      "Rent the Proceq GS8000 utility GPR from Smart Scanning Canada. Real-time 2D and 3D subsurface scans for utilities, pavement, and site investigation.",
+      "Rent or buy the Proceq GS8000 utility GPR from Smart Scanning Canada. Real-time 2D and 3D subsurface scans for utilities, pavement, and site investigation.",
     paragraphs: [
       "The Proceq GS8000 is a ground penetrating radar for fast subsurface utility detection and mapping. Stepped-frequency radar gives high-resolution imaging for buried utilities, infrastructure condition, and other non-destructive investigations.",
       "Operators scan larger areas while watching the data in real time in the Proceq GPR Subsurface app. The software shows 2D and 3D views so a crew can pick out pipes, conduits, cables, voids, and structural elements without opening the ground.",
       "The cart is used for subsurface utility engineering (SUE), construction investigations, road and pavement work, and infrastructure inspections. The point of the survey is to cut the chance of a utility strike and to give engineers and contractors a clearer picture before they dig.",
-      "It is compact enough to deploy for a single job. Smart Scanning rents the GS8000 across Canada. It is not on the sales list.",
+      "It is compact enough to deploy for a single job. Smart Scanning rents and sells the GS8000 across Canada.",
     ],
     highlights: [
       "Real-time 2D and 3D imaging in the Proceq GPR Subsurface app",
@@ -373,7 +373,7 @@ export const equipment: Equipment[] = [
       },
     ],
     rental: true,
-    sale: false,
+    sale: true,
   },
   {
     slug: "gs9000",
@@ -383,11 +383,11 @@ export const equipment: Equipment[] = [
     summary:
       "50-channel dual-polarization GPR with GNSS for large-area utility, pavement, bridge deck, and concrete surveys.",
     metaDescription:
-      "Rent the Proceq GS9000 GX1 in Canada. A 50-channel GPR array with GNSS, 500–3000 MHz, for utilities, bridge decks, and pavement.",
+      "Rent or buy the Proceq GS9000 GX1 in Canada. A 50-channel GPR array with GNSS, 500–3000 MHz, for utilities, bridge decks, and pavement.",
     paragraphs: [
       "The Proceq GS9000 GX1 is a multichannel ground penetrating radar for infrastructure work that covers a lot of ground. A 50-channel, dual-polarization antenna array and stepped-frequency radar collect high-resolution data for utility locating, concrete scanning, bridge deck inspection, and pavement analysis.",
       "The published frequency range is 500–3000 MHz, aimed at shallow and mid-depth targets. The system collects up to 27,500 scans per second and integrates GNSS so surveys are georeferenced. With the Proceq GPR Subsurface app, crews can watch 3D subsurface data in the field instead of leaving all of the interpretation for the office.",
-      "The platform is built for job sites: IP65 protection, carbon-fiber construction, and hot-swappable batteries. Smart Scanning rents the GS9000 GX1 for large-area inspections and subsurface utility engineering. It is not offered for sale on this site.",
+      "The platform is built for job sites: IP65 protection, carbon-fiber construction, and hot-swappable batteries. Smart Scanning rents and sells the GS9000 GX1 for large-area inspections and subsurface utility engineering.",
     ],
     highlights: [
       "50-channel dual-polarization array",
@@ -460,7 +460,7 @@ export const equipment: Equipment[] = [
       },
     ],
     rental: true,
-    sale: false,
+    sale: true,
   },
   {
     slug: "pd8050",
@@ -470,11 +470,11 @@ export const equipment: Equipment[] = [
     summary:
       "Ultrasonic pulse-echo array for structural imaging, object detection, and defect detection in concrete.",
     metaDescription:
-      "Rent the Proceq Pundit PD8050 ultrasonic pulse-echo system in Canada. Thickness, voids, delamination, and rebar imaging on an iPad.",
+      "Rent or buy the Proceq Pundit PD8050 ultrasonic pulse-echo system in Canada. Thickness, voids, delamination, and rebar imaging on an iPad.",
     paragraphs: [
       "The Pundit PD8050 puts structural imaging, object detection, and defect detection into one ultrasonic pulse-echo instrument. It is for non-destructive concrete testing: cracks, voids, delamination, and other subsurface defects, without opening the structure.",
       "In the field it shows real-time 2D and 3D imaging, with AI-assisted analysis and wireless operation, as described on the Smart Scanning product page. One unit covers thickness, defect detection, and a quality check.",
-      "Smart Scanning rents the PD8050. It is not part of the GP sales list.",
+      "Smart Scanning rents and sells the PD8050 across Canada.",
     ],
     highlights: [
       "Multi-channel ultrasonic pulse echo",
@@ -535,7 +535,7 @@ export const equipment: Equipment[] = [
       },
     ],
     rental: true,
-    sale: false,
+    sale: true,
   },
   {
     slug: "pi8000",
@@ -545,11 +545,11 @@ export const equipment: Equipment[] = [
     summary:
       "A single wireless probe for pile integrity testing and impact-echo thickness and defect checks on concrete.",
     metaDescription:
-      "Rent the Proceq PI8000 in Canada for pile integrity and impact-echo testing. One probe for pile length, slab thickness, voids, and delamination.",
+      "Rent or buy the Proceq PI8000 in Canada for pile integrity and impact-echo testing. One probe for pile length, slab thickness, voids, and delamination.",
     paragraphs: [
       "The PI8000 is an impact-echo and pile-integrity instrument. It is not a phased-array ultrasonic system. Screening Eagle describes it as one probe and app for concrete pile testing, concrete slab testing, thickness measurement, and defect detection.",
       "For piles, it uses low-strain pile integrity testing to check quality, estimate length, and flag major defects early. For walls and slabs, impact echo checks thickness and looks for internal defects such as voids or delamination. Screening Eagle’s published range is a maximum impact-echo thickness of about 60 to 80 cm, depending on concrete quality and the impactor, and a pile length-to-diameter ratio of about 30 to 60, depending on the soil.",
-      "The probe is wireless. The app compares piles on one site, tags defects or objects, keeps a logbook, and can apply filter settings across piles of the same type. Smart Scanning rents the PI8000 for bridge, building, and foundation work. It is not on the sales list.",
+      "The probe is wireless. The app compares piles on one site, tags defects or objects, keeps a logbook, and can apply filter settings across piles of the same type. Smart Scanning rents and sells the PI8000 for bridge, building, and foundation work.",
     ],
     highlights: [
       "One probe for pile integrity and impact echo",
@@ -605,7 +605,7 @@ export const equipment: Equipment[] = [
       },
     ],
     rental: true,
-    sale: false,
+    sale: true,
   },
   {
     slug: "pm8000",
@@ -615,11 +615,11 @@ export const equipment: Equipment[] = [
     summary:
       "Eddy-current cover meter for locating rebar and measuring concrete cover with the Profometer app.",
     metaDescription:
-      "Rent the Proceq PM8000 cover meter from Smart Scanning Canada. Eddy-current rebar location, cover measurement, and iPad mapping before you drill or cut.",
+      "Rent or buy the Proceq PM8000 cover meter from Smart Scanning Canada. Eddy-current rebar location, cover measurement, and iPad mapping before you drill or cut.",
     paragraphs: [
       "The PM8000 is a concrete cover meter for locating reinforcing steel and measuring cover depth. A handheld sensor pairs with the Proceq Profometer app on an iPad so the crew can see and map rebar as they scan.",
       "It is the tool engineers, contractors, and inspectors use before drilling, coring, or cutting, and when a structural assessment needs cover readings and a layout they can document.",
-      "Smart Scanning rents the PM8000. It uses eddy current, not radar, so it complements a GP-series GPR when the question is cover depth and bar layout rather than a full subsurface image.",
+      "Smart Scanning rents and sells the PM8000. It uses eddy current, not radar, so it complements a GP-series GPR when the question is cover depth and bar layout rather than a full subsurface image.",
     ],
     highlights: [
       "Rebar location and concrete cover in one handheld sensor",
@@ -682,7 +682,7 @@ export const equipment: Equipment[] = [
       },
     ],
     rental: true,
-    sale: false,
+    sale: true,
   },
 ];
 

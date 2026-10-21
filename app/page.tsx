@@ -74,8 +74,9 @@ export default function HomePage() {
           <p className="mt-6 max-w-2xl text-lg text-muted">
             Smart Scanning supplies subsurface imaging and concrete inspection tools
             for contractors, engineers, and infrastructure crews across Canada. As an
-            authorized Proceq dealer and rental provider, we deliver the instrument
-            and the guidance to see beneath the surface with confidence.
+            authorized Proceq dealer and rental provider, we rent and sell the full
+            lineup, and we deliver the instrument and the guidance to see beneath
+            the surface with confidence.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link
@@ -129,13 +130,13 @@ export default function HomePage() {
           <article className="rounded-2xl border border-white/10 bg-slate p-6">
             <p className="text-sm font-bold tracking-wide text-lime uppercase">Sales</p>
             <h2 className="mt-2 font-display text-3xl font-bold">
-              GP-series concrete GPR for purchase
+              The same lineup, available to buy
             </h2>
             <p className="mt-3 text-muted">
-              The GP8000, GP8000 Lite, GP8100, and GP8800 are also for sale. Utility
-              GPR, pulse echo, impact echo, and the cover meter stay in the rental
-              fleet. Quotes come from {site.email}. This site does not list prices
-              or take orders online.
+              Every instrument in the rental catalog is also for sale: concrete GPR,
+              the GS8000 and GS9000, the Pundit PD8050, the PI8000, and the PM8000
+              cover meter. Quotes come from {site.email}. This site does not list
+              prices or take orders online.
             </p>
             <Link href="/sales" className="mt-5 inline-flex font-semibold text-link hover:text-lime">
               See equipment for sale

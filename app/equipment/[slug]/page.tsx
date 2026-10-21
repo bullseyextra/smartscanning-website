@@ -94,8 +94,14 @@ export default async function EquipmentPage(props: PageProps<"/equipment/[slug]"
               </li>
               <li aria-hidden="true">/</li>
               <li>
-                <Link href={item.sale ? "/sales" : "/rentals"} className="hover:text-lime">
-                  {item.sale ? "Sales" : "Rentals"}
+                <Link href="/rentals" className="hover:text-lime">
+                  Rentals
+                </Link>
+                <span className="px-2" aria-hidden="true">
+                  ·
+                </span>
+                <Link href="/sales" className="hover:text-lime">
+                  Sales
                 </Link>
               </li>
               <li aria-hidden="true">/</li>
@@ -110,15 +116,9 @@ export default async function EquipmentPage(props: PageProps<"/equipment/[slug]"
             <li className="rounded-full border border-teal/50 px-3 py-1 text-sm text-link">
               Available to rent
             </li>
-            {item.sale ? (
-              <li className="rounded-full border border-lime/50 px-3 py-1 text-sm text-lime">
-                Available to buy
-              </li>
-            ) : (
-              <li className="rounded-full border border-white/15 px-3 py-1 text-sm text-muted">
-                Rental only
-              </li>
-            )}
+            <li className="rounded-full border border-lime/50 px-3 py-1 text-sm text-lime">
+              Available to buy
+            </li>
           </ul>
         </div>
       </section>
@@ -156,16 +156,14 @@ export default async function EquipmentPage(props: PageProps<"/equipment/[slug]"
                 href={`/contact?equipment=${item.slug}&intent=rental`}
                 className="inline-flex justify-center rounded-full bg-lime px-5 py-3 font-semibold text-ink hover:bg-lime/90"
               >
-                Request a rental quote
+                Rent
               </Link>
-              {item.sale ? (
-                <Link
-                  href={`/contact?equipment=${item.slug}&intent=sale`}
-                  className="inline-flex justify-center rounded-full border border-white/30 px-5 py-3 font-semibold hover:border-lime hover:text-lime"
-                >
-                  Ask about buying
-                </Link>
-              ) : null}
+              <Link
+                href={`/contact?equipment=${item.slug}&intent=sale`}
+                className="inline-flex justify-center rounded-full border border-white/30 px-5 py-3 font-semibold hover:border-lime hover:text-lime"
+              >
+                Buy
+              </Link>
             </div>
           </div>
         </div>
