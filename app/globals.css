@@ -38,6 +38,10 @@ body {
   font-family: var(--font-sans), "Segoe UI", sans-serif;
 }
 
+.bg-catalog {
+  background-color: var(--catalog);
+}
+
 ::selection {
   background: #316c74;
   color: #f4f7f8;
