@@ -181,7 +181,7 @@ export default function HomePage() {
       <section className="bg-charcoal">
         <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 py-16 md:grid-cols-2 md:px-6">
           <div>
-            <h2 className="font-display text-4xl font-bold">Why crews call Winnipeg</h2>
+            <h2 className="font-display text-4xl font-bold">Why professionals call Smart Scanning</h2>
             <ul className="mt-6 space-y-4 text-muted">
               <li>
                 <strong className="text-text">The right unit, not a generic radar.</strong>{" "}

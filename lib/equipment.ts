@@ -90,8 +90,8 @@ export const equipment: Equipment[] = [
       {
         src: "/images/gp8000.png",
         alt: "Proceq GP8000 handheld concrete GPR with its four-wheel encoder and a separate battery pack",
-        width: 900,
-        height: 882,
+        width: 848,
+        height: 828,
       },
       {
         src: "/images/gp8000-field.jpg",
@@ -154,10 +154,10 @@ export const equipment: Equipment[] = [
     ],
     images: [
       {
-        src: "/images/gp8000-lite.jpg",
+        src: "/images/gp8000-lite.png",
         alt: "Proceq GP8000 Lite concrete GPR, a white handheld probe with a green wheel carriage",
-        width: 900,
-        height: 882,
+        width: 844,
+        height: 809,
       },
     ],
     rental: true,
@@ -220,10 +220,10 @@ export const equipment: Equipment[] = [
     ],
     images: [
       {
-        src: "/images/gp8100.jpg",
+        src: "/images/gp8100.png",
         alt: "Proceq GP8100 concrete GPR array, a wide white sensor with six wheels",
-        width: 900,
-        height: 882,
+        width: 867,
+        height: 488,
       },
       {
         src: "/images/gp8100-data.jpg",
@@ -301,16 +301,16 @@ export const equipment: Equipment[] = [
     ],
     images: [
       {
-        src: "/images/gp8800.jpg",
+        src: "/images/gp8800.png",
         alt: "Proceq GP8800 handheld concrete GPR, a small white sensor with a cross-polarized antenna",
-        width: 900,
-        height: 882,
+        width: 674,
+        height: 624,
       },
       {
-        src: "/images/gp8800-alt.jpg",
+        src: "/images/gp8800-alt.png",
         alt: "Proceq GP8800 mounted on an extension pole with a line laser, beside its carry case and tablet",
-        width: 900,
-        height: 882,
+        width: 893,
+        height: 781,
       },
     ],
     rental: true,
@@ -362,8 +362,8 @@ export const equipment: Equipment[] = [
       {
         src: "/images/gs8000.png",
         alt: "Proceq GS8000 utility GPR cart with a tablet mount and large survey wheels",
-        width: 1000,
-        height: 816,
+        width: 688,
+        height: 786,
       },
       {
         src: "/images/gs8000-in-use.jpg",
@@ -447,10 +447,16 @@ export const equipment: Equipment[] = [
     ],
     images: [
       {
-        src: "/images/gs9000.jpg",
-        alt: "Proceq GS9000 multichannel GPR array on pavement, with the tablet showing a wide scan swath",
-        width: 1600,
-        height: 1538,
+        src: "/images/gs9000.png",
+        alt: "Proceq GS9000 multichannel GPR on its survey cart, with the antenna array, tablet, and GNSS mast",
+        width: 1500,
+        height: 1125,
+      },
+      {
+        src: "/images/gs9000-array.png",
+        alt: "Proceq GS9000 GPR antenna array module on a wheeled cart, official product photo",
+        width: 1500,
+        height: 1125,
       },
     ],
     rental: true,
@@ -517,15 +523,15 @@ export const equipment: Equipment[] = [
     images: [
       {
         src: "/images/pd8050.png",
-        alt: "Proceq Pundit PD8050 ultrasonic pulse-echo array with 16 dry-point contacts",
-        width: 1400,
-        height: 788,
+        alt: "Proceq Pundit PD8050 ultrasonic pulse-echo sensor, a black array with an orange handle and dry-point contacts",
+        width: 1500,
+        height: 1125,
       },
       {
-        src: "/images/pd8050-stock.jpg",
-        alt: "Pundit PD8050 kit with the sensor, tablet, and accessories laid out in front of the carry case",
-        width: 1200,
-        height: 790,
+        src: "/images/pd8050-angle.png",
+        alt: "Proceq Pundit PD8050 ultrasonic pulse-echo array shown from the contact face",
+        width: 1500,
+        height: 1125,
       },
     ],
     rental: true,
@@ -592,10 +598,10 @@ export const equipment: Equipment[] = [
     ],
     images: [
       {
-        src: "/images/pi8000.jpg",
+        src: "/images/pi8000.png",
         alt: "Proceq Pundit PI8000 impact-echo and pile-integrity probe held in one hand",
-        width: 1100,
-        height: 884,
+        width: 957,
+        height: 790,
       },
     ],
     rental: true,
@@ -657,22 +663,22 @@ export const equipment: Equipment[] = [
     ],
     images: [
       {
-        src: "/images/pm8000.jpg",
+        src: "/images/pm8000.png",
         alt: "Proceq PM8000 cover meter, a compact black and orange sensor",
-        width: 1100,
-        height: 789,
+        width: 1021,
+        height: 711,
       },
       {
-        src: "/images/pm8000-2.jpg",
+        src: "/images/pm8000-2.png",
         alt: "Hand using the PM8000 cover meter on concrete while an iPad shows a rebar scan",
-        width: 1100,
-        height: 825,
+        width: 1019,
+        height: 743,
       },
       {
-        src: "/images/pm8000-3.jpg",
+        src: "/images/pm8000-3.png",
         alt: "PM8000 cover meter beside an iPad open to the Profometer rebar map",
-        width: 1100,
-        height: 763,
+        width: 926,
+        height: 609,
       },
     ],
     rental: true,
