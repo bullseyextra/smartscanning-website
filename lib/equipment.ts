@@ -10,11 +10,40 @@ export type SpecGroup = {
   items: string[];
 };
 
+export const equipmentGroups = [
+  {
+    id: "concrete-gpr-scanners",
+    title: "Concrete GPR Scanners",
+    description:
+      "Handheld and compact systems for concrete: rebar, post-tension ducts, voids, live wires, and thickness.",
+  },
+  {
+    id: "subsurface-utility-mapping-gpr",
+    title: "Subsurface / Utility Mapping GPR",
+    description:
+      "Cart-based systems for underground utilities, pavements, bridges, and large-area mapping.",
+  },
+  {
+    id: "ultrasonic-acoustic-testing",
+    title: "Ultrasonic & Acoustic Testing (Pundit)",
+    description:
+      "Pulse-echo and impact-based systems for defects, thickness, and pile integrity.",
+  },
+  {
+    id: "rebar-cover-meters",
+    title: "Rebar & Cover Meters",
+    description:
+      "Electromagnetic cover meters for rebar location, cover depth, and diameter.",
+  },
+] as const;
+
+export type EquipmentGroupTitle = (typeof equipmentGroups)[number]["title"];
+
 export type Equipment = {
   slug: string;
   name: string;
-  category: string;
-  group: "Concrete GPR" | "Utility GPR" | "Other NDT";
+  category: EquipmentGroupTitle;
+  group: EquipmentGroupTitle;
   summary: string;
   metaDescription: string;
   paragraphs: string[];
@@ -29,9 +58,9 @@ export type Equipment = {
 export const equipment: Equipment[] = [
   {
     slug: "gp8000",
-    name: "Proceq GP8000",
-    category: "Concrete GPR",
-    group: "Concrete GPR",
+    name: "GP8000",
+    category: "Concrete GPR Scanners",
+    group: "Concrete GPR Scanners",
     summary:
       "Portable concrete GPR for inspections and structural imaging with stepped-frequency continuous-wave radar.",
     metaDescription:
@@ -105,9 +134,9 @@ export const equipment: Equipment[] = [
   },
   {
     slug: "gp8000-lite",
-    name: "Proceq GP8000 Lite",
-    category: "Concrete GPR",
-    group: "Concrete GPR",
+    name: "GP8000 Lite",
+    category: "Concrete GPR Scanners",
+    group: "Concrete GPR Scanners",
     summary:
       "A simpler concrete scanner for fast detection of rebar, live wires, and other objects.",
     metaDescription:
@@ -165,9 +194,9 @@ export const equipment: Equipment[] = [
   },
   {
     slug: "gp8100",
-    name: "Proceq GP8100",
-    category: "Concrete GPR array",
-    group: "Concrete GPR",
+    name: "GP8100",
+    category: "Concrete GPR Scanners",
+    group: "Concrete GPR Scanners",
     summary:
       "Portable concrete GPR array for quick object detection and dense data collection in one pass.",
     metaDescription:
@@ -237,9 +266,9 @@ export const equipment: Equipment[] = [
   },
   {
     slug: "gp8800",
-    name: "Proceq GP8800",
-    category: "Handheld concrete GPR",
-    group: "Concrete GPR",
+    name: "GP8800",
+    category: "Concrete GPR Scanners",
+    group: "Concrete GPR Scanners",
     summary:
       "Handheld wireless concrete GPR for inspections in tight spots, using SFCW radar that fits in the palm of your hand.",
     metaDescription:
@@ -318,9 +347,9 @@ export const equipment: Equipment[] = [
   },
   {
     slug: "gs8000",
-    name: "Proceq GS8000",
-    category: "Utility GPR",
-    group: "Utility GPR",
+    name: "GS8000",
+    category: "Subsurface / Utility Mapping GPR",
+    group: "Subsurface / Utility Mapping GPR",
     summary:
       "Stepped-frequency utility GPR for locating buried utilities and mapping subsurface features in real time.",
     metaDescription:
@@ -377,9 +406,9 @@ export const equipment: Equipment[] = [
   },
   {
     slug: "gs9000",
-    name: "Proceq GS9000 GX1",
-    category: "Multichannel utility GPR",
-    group: "Utility GPR",
+    name: "GS9000 GX1",
+    category: "Subsurface / Utility Mapping GPR",
+    group: "Subsurface / Utility Mapping GPR",
     summary:
       "50-channel dual-polarization GPR with GNSS for large-area utility, pavement, bridge deck, and concrete surveys.",
     metaDescription:
@@ -464,9 +493,9 @@ export const equipment: Equipment[] = [
   },
   {
     slug: "pd8050",
-    name: "Proceq Pundit PD8050",
-    category: "Ultrasonic pulse echo",
-    group: "Other NDT",
+    name: "Pundit PD8050",
+    category: "Ultrasonic & Acoustic Testing (Pundit)",
+    group: "Ultrasonic & Acoustic Testing (Pundit)",
     summary:
       "Ultrasonic pulse-echo array for structural imaging, object detection, and defect detection in concrete.",
     metaDescription:
@@ -539,9 +568,9 @@ export const equipment: Equipment[] = [
   },
   {
     slug: "pi8000",
-    name: "Proceq Pundit PI8000",
-    category: "Impact echo and pile integrity",
-    group: "Other NDT",
+    name: "Pundit PI8000",
+    category: "Ultrasonic & Acoustic Testing (Pundit)",
+    group: "Ultrasonic & Acoustic Testing (Pundit)",
     summary:
       "A single wireless probe for pile integrity testing and impact-echo thickness and defect checks on concrete.",
     metaDescription:
@@ -609,17 +638,17 @@ export const equipment: Equipment[] = [
   },
   {
     slug: "pm8000",
-    name: "Proceq PM8000",
-    category: "Cover meter",
-    group: "Other NDT",
+    name: "Profometer PM8000",
+    category: "Rebar & Cover Meters",
+    group: "Rebar & Cover Meters",
     summary:
       "Eddy-current cover meter for locating rebar and measuring concrete cover with the Profometer app.",
     metaDescription:
-      "Rent or buy the Proceq PM8000 cover meter from Smart Scanning Canada. Eddy-current rebar location, cover measurement, and iPad mapping before you drill or cut.",
+      "Rent or buy the Proceq Profometer PM8000 cover meter from Smart Scanning Canada. Eddy-current rebar location, cover measurement, and iPad mapping before you drill or cut.",
     paragraphs: [
-      "The PM8000 is a concrete cover meter for locating reinforcing steel and measuring cover depth. A handheld sensor pairs with the Proceq Profometer app on an iPad so the crew can see and map rebar as they scan.",
+      "The Profometer PM8000 is a concrete cover meter for locating reinforcing steel and measuring cover depth. A handheld sensor pairs with the Proceq Profometer app on an iPad so the crew can see and map rebar as they scan.",
       "It is the tool engineers, contractors, and inspectors use before drilling, coring, or cutting, and when a structural assessment needs cover readings and a layout they can document.",
-      "Smart Scanning rents and sells the PM8000. It uses eddy current, not radar, so it complements a GP-series GPR when the question is cover depth and bar layout rather than a full subsurface image.",
+      "Smart Scanning rents and sells the Profometer PM8000. It uses eddy current, not radar, so it complements a GP-series GPR when the question is cover depth and bar layout rather than a full subsurface image.",
     ],
     highlights: [
       "Rebar location and concrete cover in one handheld sensor",
@@ -692,9 +721,3 @@ export function getEquipment(slug: string) {
 
 export const rentalEquipment = equipment.filter((item) => item.rental);
 export const saleEquipment = equipment.filter((item) => item.sale);
-
-export const equipmentGroups = [
-  "Concrete GPR",
-  "Utility GPR",
-  "Other NDT",
-] as const;

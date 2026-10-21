@@ -7,7 +7,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "NDT Equipment Rentals",
   description:
-    "Rent authorized Proceq GPR and NDT equipment anywhere in Canada. GP8000, GP8100, GP8800, GS8000, GS9000 GX1, PD8050, PI8000, and PM8000.",
+    "Rent authorized Proceq GPR and NDT equipment anywhere in Canada. GP8000, GP8000 Lite, GP8100, GP8800, GS8000, GS9000 GX1, Pundit PD8050, Pundit PI8000, and Profometer PM8000.",
   alternates: { canonical: "/rentals" },
   openGraph: {
     title: "NDT Equipment Rentals | Smart Scanning Canada",
@@ -35,12 +35,12 @@ export default function RentalsPage() {
           </p>
           <ul className="mt-6 flex flex-wrap gap-3">
             {equipmentGroups.map((group) => (
-              <li key={group}>
+              <li key={group.id}>
                 <a
-                  href={`#${group.toLowerCase().replace(/\s+/g, "-")}`}
+                  href={`#${group.id}`}
                   className="inline-flex rounded-full border border-white/15 px-4 py-2 font-semibold text-link hover:border-lime hover:text-lime"
                 >
-                  {group}
+                  {group.title}
                 </a>
               </li>
             ))}
@@ -48,15 +48,16 @@ export default function RentalsPage() {
         </div>
       </section>
       {equipmentGroups.map((group, index) => {
-        const items = rentalEquipment.filter((item) => item.group === group);
+        const items = rentalEquipment.filter((item) => item.group === group.title);
         return (
           <section
-            key={group}
-            id={group.toLowerCase().replace(/\s+/g, "-")}
+            key={group.id}
+            id={group.id}
             className={index % 2 === 0 ? "bg-ink" : "bg-slate"}
           >
             <div className="mx-auto max-w-6xl px-4 py-14 md:px-6">
-              <h2 className="font-display text-3xl font-bold">{group}</h2>
+              <h2 className="font-display text-3xl font-bold">{group.title}</h2>
+              <p className="mt-3 max-w-3xl text-lg text-muted">{group.description}</p>
               <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 {items.map((item) => (
                   <EquipmentCard key={item.slug} item={item} />

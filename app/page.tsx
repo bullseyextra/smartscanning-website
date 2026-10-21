@@ -40,7 +40,7 @@ const industries = [
   },
   {
     title: "Foundations",
-    text: "Pile integrity and impact-echo checks with the PI8000 when the question is length, thickness, or a major defect.",
+    text: "Pile integrity and impact-echo checks with the Pundit PI8000 when the question is length, thickness, or a major defect.",
   },
   {
     title: "Geotechnical and investigation",
@@ -118,9 +118,9 @@ export default function HomePage() {
               Flexible equipment rentals across Canada
             </h2>
             <p className="mt-3 text-muted">
-              Every instrument on this site can be rented: four concrete GP models,
-              the GS8000 and GS9000 GX1 utility radars, the Pundit PD8050, the PI8000,
-              and the PM8000 cover meter. Tell us the dates, the city, and the
+              Every instrument on this site can be rented: four concrete GPR scanners,
+              the GS8000 and GS9000 GX1 mapping systems, the Pundit PD8050, the Pundit
+              PI8000, and the Profometer PM8000. Tell us the dates, the city, and the
               question you need answered.
             </p>
             <Link href="/rentals" className="mt-5 inline-flex font-semibold text-link hover:text-lime">
@@ -133,10 +133,10 @@ export default function HomePage() {
               The same lineup, available to buy
             </h2>
             <p className="mt-3 text-muted">
-              Every instrument in the rental catalog is also for sale: concrete GPR,
-              the GS8000 and GS9000, the Pundit PD8050, the PI8000, and the PM8000
-              cover meter. Quotes come from {site.email}. This site does not list
-              prices or take orders online.
+              Every instrument in the rental catalog is also for sale: the concrete GPR
+              scanners, the GS8000 and GS9000 GX1, the Pundit PD8050, the Pundit PI8000,
+              and the Profometer PM8000. Quotes come from {site.email}. This site does
+              not list prices or take orders online.
             </p>
             <Link href="/sales" className="mt-5 inline-flex font-semibold text-link hover:text-lime">
               See equipment for sale
@@ -165,8 +165,17 @@ export default function HomePage() {
           <h2 className="font-display text-4xl font-bold">Industries we equip</h2>
           <p className="mt-3 max-w-3xl text-lg text-muted">
             Smart Scanning supplies the instrument, training, and guidance. Field GPR
-            and utility locating services are the work of our sister company, Structure
-            Scan Inc.
+            and utility locating services are the work of our sister company,{" "}
+            <a
+              href="https://structurescan.ca"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-link hover:text-lime"
+            >
+              Structure Scan Inc.
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
+            .
           </p>
           <ul className="mt-8 grid gap-4 md:grid-cols-2">
             {industries.map((industry) => (
