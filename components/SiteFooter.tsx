@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { EmailLink, PhoneLink } from "@/components/ContactMarks";
 import { YouTubeLink } from "@/components/YouTubeLink";
 import { site } from "@/lib/site";
 
@@ -48,23 +49,21 @@ export function SiteFooter() {
                 Contact
               </Link>
             </li>
+            <li>
+              <Link className="hover:text-lime" href="/privacy">
+                Privacy
+              </Link>
+            </li>
           </ul>
         </div>
         <div>
           <h2 className="font-display text-lg font-bold text-text">Contact</h2>
           <ul className="mt-3 space-y-2">
             <li>
-              <a className="hover:text-lime" href={`tel:${site.phoneTel}`}>
-                {site.phoneDisplay}
-              </a>
+              <PhoneLink className="hover:text-lime" />
             </li>
             <li>
-              <a className="hover:text-lime" href={`mailto:${site.email}`}>
-                {site.email}
-              </a>
-            </li>
-            <li>
-              <YouTubeLink />
+              <EmailLink className="hover:text-lime" />
             </li>
             <li>
               <a className="hover:text-lime" href={site.structureScan}>
@@ -75,6 +74,9 @@ export function SiteFooter() {
               <a className="hover:text-lime" href={site.mb1call}>
                 MB1Call
               </a>
+            </li>
+            <li>
+              <YouTubeLink />
             </li>
           </ul>
         </div>

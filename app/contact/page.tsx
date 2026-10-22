@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Suspense } from "react";
+import { EmailLink, PhoneLink } from "@/components/ContactMarks";
 import { InquiryForm } from "@/components/InquiryForm";
 import { site } from "@/lib/site";
 
@@ -58,14 +59,10 @@ export default function ContactPage() {
                 {site.city} {site.region} {site.postalCode}
               </p>
               <p>
-                <a className="text-link hover:text-lime" href={`tel:${site.phoneTel}`}>
-                  {site.phoneDisplay}
-                </a>
+                <PhoneLink className="text-link hover:text-lime" />
               </p>
               <p>
-                <a className="text-link hover:text-lime" href={`mailto:${site.email}`}>
-                  {site.email}
-                </a>
+                <EmailLink className="text-link hover:text-lime" />
               </p>
             </address>
             <figure className="mt-6 overflow-hidden rounded-2xl border border-white/10">
