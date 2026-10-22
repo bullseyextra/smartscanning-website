@@ -39,20 +39,32 @@ function EnvelopeIcon() {
   );
 }
 
-export function PhoneLink({ className = "" }: { className?: string }) {
+export function PhoneLink({
+  className = "",
+  labelClassName = "",
+}: {
+  className?: string;
+  labelClassName?: string;
+}) {
   return (
     <a className={`inline-flex items-center gap-2 ${className}`} href={`tel:${site.phoneTel}`}>
       <PhoneIcon />
-      {site.phoneDisplay}
+      <span className={labelClassName}>{site.phoneDisplay}</span>
     </a>
   );
 }
 
-export function EmailLink({ className = "" }: { className?: string }) {
+export function EmailLink({
+  className = "",
+  labelClassName = "",
+}: {
+  className?: string;
+  labelClassName?: string;
+}) {
   return (
     <a className={`inline-flex items-center gap-2 ${className}`} href={`mailto:${site.email}`}>
       <EnvelopeIcon />
-      {site.email}
+      <span className={labelClassName}>{site.email}</span>
     </a>
   );
 }

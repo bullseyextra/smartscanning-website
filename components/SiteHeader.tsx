@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { site } from "@/lib/site";
+import { EmailLink, PhoneLink } from "@/components/ContactMarks";
 
 const links = [
   { href: "/rentals", label: "Rentals" },
@@ -12,28 +12,15 @@ const links = [
   { href: "/contact", label: "Contact" },
 ];
 
+const contactClass = "text-sm text-muted hover:text-lime";
+const contactLabelClass = "max-xl:sr-only";
+
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
 
   return (
     <header className="sticky top-0 z-40 border-b border-white/10 bg-ink/95 backdrop-blur">
-      <div className="hidden bg-charcoal text-sm text-muted md:block">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-2">
-          <p>Built for Professionals · Rent or buy the full Proceq lineup, Canada-wide</p>
-          <p>
-            <a className="text-link hover:text-lime" href={`tel:${site.phoneTel}`}>
-              {site.phoneDisplay}
-            </a>
-            <span className="px-2 text-steel" aria-hidden="true">
-              |
-            </span>
-            <a className="text-link hover:text-lime" href={`mailto:${site.email}`}>
-              {site.email}
-            </a>
-          </p>
-        </div>
-      </div>
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 md:px-6">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 lg:px-6">
         <Link href="/" className="shrink-0 bg-transparent" onClick={() => setOpen(false)}>
           <Image
             src="/images/logo.png"
@@ -41,10 +28,13 @@ export function SiteHeader() {
             width={2072}
             height={450}
             priority
-            className="h-11 w-auto bg-transparent md:h-14"
+            className="h-11 w-auto bg-transparent lg:h-12"
           />
         </Link>
-        <nav className="hidden items-center gap-6 md:flex" aria-label="Primary">
+        <nav
+          className="hidden items-center gap-4 whitespace-nowrap lg:flex xl:gap-5"
+          aria-label="Primary"
+        >
           {links.map((link) => (
             <Link
               key={link.href}
@@ -54,16 +44,18 @@ export function SiteHeader() {
               {link.label}
             </Link>
           ))}
+          <PhoneLink className={contactClass} labelClassName={contactLabelClass} />
+          <EmailLink className={contactClass} labelClassName={contactLabelClass} />
           <Link
             href="/contact?intent=rental"
-            className="rounded-full bg-lime px-4 py-2 font-semibold text-ink hover:bg-lime/90"
+            className="shrink-0 rounded-full bg-lime px-4 py-2 text-sm font-semibold text-ink hover:bg-lime/90"
           >
             Request a quote
           </Link>
         </nav>
         <button
           type="button"
-          className="inline-flex items-center rounded-md border border-white/20 px-3 py-2 font-semibold text-text md:hidden"
+          className="inline-flex items-center rounded-md border border-white/20 px-3 py-2 font-semibold text-text lg:hidden"
           aria-expanded={open}
           aria-controls="mobile-nav"
           onClick={() => setOpen((value) => !value)}
@@ -72,7 +64,11 @@ export function SiteHeader() {
         </button>
       </div>
       {open ? (
-        <nav id="mobile-nav" className="border-t border-white/10 bg-charcoal md:hidden" aria-label="Mobile">
+        <nav
+          id="mobile-nav"
+          className="border-t border-white/10 bg-charcoal lg:hidden"
+          aria-label="Mobile"
+        >
           <ul className="mx-auto flex max-w-6xl flex-col px-4 py-3">
             <li>
               <Link href="/" className="block py-3 font-semibold" onClick={() => setOpen(false)}>
@@ -90,8 +86,20 @@ export function SiteHeader() {
                 </Link>
               </li>
             ))}
-            <li className="py-3 text-link">
-              <a href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a>
+            <li className="py-3">
+              <PhoneLink className="text-link hover:text-lime" />
+            </li>
+            <li className="py-3">
+              <EmailLink className="text-link hover:text-lime" />
+            </li>
+            <li className="py-3">
+              <Link
+                href="/contact?intent=rental"
+                className="inline-flex rounded-full bg-lime px-4 py-2 font-semibold text-ink"
+                onClick={() => setOpen(false)}
+              >
+                Request a quote
+              </Link>
             </li>
           </ul>
         </nav>
