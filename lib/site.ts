@@ -18,17 +18,22 @@ export const site = {
   screeningEagle: "https://www.screeningeagle.com",
 } as const;
 
+export const CANONICAL_SITE_URL = "https://smartscanning.ca";
+
+export const CANONICAL_HOST = "smartscanning.ca";
+
+/**
+ * Hosts that 308 to the apex. They must not also send noindex, or Google can
+ * drop the redirect target. Every other host (previews, localhost) is noindex.
+ */
+export const APEX_REDIRECT_HOSTS = [
+  "www.smartscanning.ca",
+  "smartscanning-website.vercel.app",
+] as const;
+
 export function getSiteUrl() {
-  const explicit = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "");
-  if (explicit) return explicit;
-  if (
-    process.env.VERCEL_ENV === "production" &&
-    process.env.VERCEL_PROJECT_PRODUCTION_URL
-  ) {
-    return `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`;
-  }
-  if (process.env.VERCEL_URL) return `https://${process.env.VERCEL_URL}`;
-  return "https://smartscanning.ca";
+  const explicit = process.env.NEXT_PUBLIC_SITE_URL?.trim().replace(/\/$/, "");
+  return explicit || CANONICAL_SITE_URL;
 }
 
 export function localBusinessJsonLd(siteUrl: string) {
