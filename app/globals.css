@@ -1,0 +1,196 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #16181b;
+  --charcoal: #282a2e;
+  --slate: #32363c;
+  --steel: #474a51;
+  --teal: #43949f;
+  --teal-dark: #316c74;
+  --catalog: #12343b;
+  --lime: #95bf48;
+  --text: #f4f7f8;
+  --muted: #d5dee1;
+  --link: #8fd4dc;
+  --background: var(--ink);
+  --foreground: var(--text);
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-charcoal: var(--charcoal);
+  --color-slate: var(--slate);
+  --color-steel: var(--steel);
+  --color-teal: var(--teal);
+  --color-teal-dark: var(--teal-dark);
+  --color-catalog: var(--catalog);
+  --color-lime: var(--lime);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-link: var(--link);
+  --font-sans: var(--font-barlow);
+  --font-display: var(--font-barlow-condensed);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), "Segoe UI", sans-serif;
+}
+
+.bg-catalog {
+  background-color: var(--catalog);
+}
+
+::selection {
+  background: #316c74;
+  color: #f4f7f8;
+}
+
+:focus-visible {
+  outline: 2px solid #95bf48;
+  outline-offset: 3px;
+}
+
+.logo-stage {
+  position: relative;
+  display: flex;
+  align-self: center;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  min-height: 180px;
+  padding: 36px 0 28px;
+  perspective: 1100px;
+  background: transparent;
+}
+
+.logo-drop,
+.logo-yaw {
+  transform-style: preserve-3d;
+}
+
+.logo-drop {
+  width: min(100%, 28rem);
+  transform: translateY(-42px);
+}
+
+.logo-yaw {
+  position: relative;
+  width: 100%;
+}
+
+.logo-face {
+  display: block;
+  width: 100%;
+  height: auto;
+  backface-visibility: hidden;
+  transform: translateZ(1px);
+}
+
+.logo-face-back {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  transform: rotateY(180deg) translateZ(1px);
+}
+
+.logo-shadow {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  width: 74%;
+  height: 28px;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0, 0, 0, 0.95) 0%,
+    rgba(196, 214, 218, 0.55) 38%,
+    rgba(196, 214, 218, 0.16) 62%,
+    rgba(196, 214, 218, 0) 78%
+  );
+  filter: blur(2px);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%) scaleX(0.22) scaleY(0.7);
+}
+
+.logo-stage.is-playing .logo-yaw {
+  animation: logo-yaw 1.9s linear forwards;
+}
+
+.logo-stage.is-playing .logo-drop {
+  animation: logo-drop 1.15s cubic-bezier(0.16, 0.84, 0.32, 1) 1.85s forwards;
+}
+
+.logo-stage.is-playing .logo-shadow {
+  animation: logo-shadow 1.15s ease-out 1.85s forwards;
+}
+
+@keyframes logo-yaw {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+}
+
+@keyframes logo-drop {
+  0% {
+    transform: translateY(-42px);
+  }
+  58% {
+    transform: translateY(8px);
+  }
+  76% {
+    transform: translateY(-5px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes logo-shadow {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) scaleX(0.22) scaleY(0.65);
+  }
+  58% {
+    opacity: 0.85;
+    transform: translateX(-50%) scaleX(1.04) scaleY(1);
+  }
+  76% {
+    opacity: 0.35;
+    transform: translateX(-50%) scaleX(0.72) scaleY(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(-50%) scaleX(0.92) scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .logo-stage.is-playing .logo-yaw,
+  .logo-stage.is-playing .logo-drop,
+  .logo-stage.is-playing .logo-shadow,
+  .logo-yaw,
+  .logo-drop,
+  .logo-shadow {
+    animation: none !important;
+  }
+
+  .logo-drop,
+  .logo-yaw {
+    transform: none !important;
+  }
+
+  .logo-shadow {
+    opacity: 1 !important;
+    transform: translateX(-50%) scaleX(0.92) scaleY(1) !important;
+  }
+}
