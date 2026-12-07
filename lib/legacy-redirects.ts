@@ -28,6 +28,8 @@ const LEGACY_PATHS: ReadonlyArray<readonly [string, string]> = [
   ["/product-gp8800", "/equipment/gp8800"],
   ["/product-gp8800/embed", "/equipment/gp8800"],
   ["/product-gp8800/feed", "/equipment/gp8800"],
+  ["/product-gs8000", "/equipment/gs8000"],
+  ["/product-gs9000", "/equipment/gs9000"],
   ["/product-pundit", "/equipment/pd8050"],
   ["/product-pundit/embed", "/equipment/pd8050"],
   ["/product-pundit/feed", "/equipment/pd8050"],
