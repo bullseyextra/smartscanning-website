@@ -60,7 +60,7 @@ export function InquiryForm() {
     <form onSubmit={onSubmit} className="grid gap-4" noValidate>
       <p className="text-muted">
         This opens your email program with the inquiry addressed to {site.email}. The
-        website does not store the form or take payment.
+        website does not store the form.
       </p>
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="grid gap-1 font-semibold">

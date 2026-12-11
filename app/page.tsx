@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const industries = [
   {
     title: "Concrete and structures",
-    text: "Rebar, post-tension cables, conduits, cover depth, thickness, and defects before anyone drills or cores.",
+    text: "Rebar, post-tension cables, conduits, cover depth, concrete thickness, and defects before anyone drills or cores.",
   },
   {
     title: "Utilities and SUE",
@@ -40,7 +40,7 @@ const industries = [
   },
   {
     title: "Foundations",
-    text: "Pile integrity and impact-echo checks with the Pundit PI8000 when the question is length, thickness, or a major defect.",
+    text: "Pile integrity and impact-echo checks with the Pundit PI8000 when the question is length, concrete thickness, or a major defect.",
   },
   {
     title: "Geotechnical and investigation",

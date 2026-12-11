@@ -55,9 +55,9 @@ export default function AboutPage() {
               guidance so a subsurface investigation starts with the right tool.
             </p>
             <p>
-              The same lineup is available to rent for a short job or to buy for a crew
-              that wants the instrument full time. Either way, the aim is the same:
-              see beneath the surface with confidence.
+              The same lineup is available to rent for a short job, for long-term
+              rentals, or to buy for a crew that wants the instrument full time. Either
+              way, the aim is the same: see beneath the surface with confidence.
             </p>
           </div>
           <LogoMark />
@@ -66,7 +66,7 @@ export default function AboutPage() {
       <section className="bg-slate">
         <div className="mx-auto max-w-6xl px-4 py-14 md:px-6">
           <h2 className="font-display text-3xl font-bold">
-            Sister company of Structure Scan
+            A part of the Structure Scan group of companies
           </h2>
           <p className="mt-4 max-w-3xl text-lg text-muted">
             Smart Scanning is a sister company of{" "}
@@ -79,8 +79,9 @@ export default function AboutPage() {
             </a>
             , which supplies construction marking products. The GPR experience on our
             staff comes from that field work: locating utilities, scanning structures,
-            and using this class of equipment on real sites. When you rent or buy here,
-            you are talking to people who have run the scans, not only a catalogue.
+            and using this class of equipment on real sites. When you deal with Smart
+            Scanning, you&apos;re dealing with people that use this equipment daily.
+            First-hand knowledge from industry experts.
           </p>
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             <a
