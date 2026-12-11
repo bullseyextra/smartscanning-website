@@ -32,8 +32,7 @@ export default function SalesPage() {
             Every instrument available to rent is also available to buy: the GP8000,
             GP8000 Lite, GP8100, GP8800, GS8000, GS9000 GX1, Pundit PD8050, Pundit
             PI8000, and Profometer PM8000. Ask for a quote at {site.phoneDisplay} or{" "}
-            {site.email}. Prices are not listed here, and this site does not take
-            payment.
+            {site.email}.
           </p>
           <ul className="mt-6 flex flex-wrap gap-3">
             {equipmentGroups.map((group) => (

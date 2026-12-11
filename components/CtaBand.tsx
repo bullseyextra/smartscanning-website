@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 
 export function CtaBand({
   title = "Tell us the job. We will match the instrument.",
-  body = "Rental quotes, purchase questions, and training requests go to the Winnipeg desk. There is no online checkout and no published price list.",
+  body = "Rental quotes, purchase questions, and training requests go to the Winnipeg desk.",
 }: {
   title?: string;
   body?: string;
