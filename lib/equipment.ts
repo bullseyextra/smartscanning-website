@@ -13,9 +13,9 @@ export type SpecGroup = {
 export const equipmentGroups = [
   {
     id: "concrete-gpr-scanners",
-    title: "Concrete GPR Scanners",
+    title: "Handheld GPR Scanners",
     description:
-      "Handheld and compact systems for concrete: rebar, post-tension ducts, voids, live wires, and thickness.",
+      "Handheld and compact systems for concrete: rebar, post-tension ducts, voids, live wires, and concrete thickness.",
   },
   {
     id: "subsurface-utility-mapping-gpr",
@@ -27,7 +27,7 @@ export const equipmentGroups = [
     id: "ultrasonic-acoustic-testing",
     title: "Ultrasonic & Acoustic Testing (Pundit)",
     description:
-      "Pulse-echo and impact-based systems for defects, thickness, and pile integrity.",
+      "Pulse-echo and impact-based systems for defects, concrete thickness, and pile integrity.",
   },
   {
     id: "rebar-cover-meters",
@@ -59,8 +59,8 @@ export const equipment: Equipment[] = [
   {
     slug: "gp8000",
     name: "GP8000",
-    category: "Concrete GPR Scanners",
-    group: "Concrete GPR Scanners",
+    category: "Handheld GPR Scanners",
+    group: "Handheld GPR Scanners",
     summary:
       "Portable concrete GPR for inspections and structural imaging with stepped-frequency continuous-wave radar.",
     metaDescription:
@@ -135,8 +135,8 @@ export const equipment: Equipment[] = [
   {
     slug: "gp8000-lite",
     name: "GP8000 Lite",
-    category: "Concrete GPR Scanners",
-    group: "Concrete GPR Scanners",
+    category: "Handheld GPR Scanners",
+    group: "Handheld GPR Scanners",
     summary:
       "A simpler concrete scanner for fast detection of rebar, live wires, and other objects.",
     metaDescription:
@@ -195,8 +195,8 @@ export const equipment: Equipment[] = [
   {
     slug: "gp8100",
     name: "GP8100",
-    category: "Concrete GPR Scanners",
-    group: "Concrete GPR Scanners",
+    category: "Handheld GPR Scanners",
+    group: "Handheld GPR Scanners",
     summary:
       "Portable concrete GPR array for quick object detection and dense data collection in one pass.",
     metaDescription:
@@ -267,8 +267,8 @@ export const equipment: Equipment[] = [
   {
     slug: "gp8800",
     name: "GP8800",
-    category: "Concrete GPR Scanners",
-    group: "Concrete GPR Scanners",
+    category: "Handheld GPR Scanners",
+    group: "Handheld GPR Scanners",
     summary:
       "Handheld wireless concrete GPR for inspections in tight spots, using SFCW radar that fits in the palm of your hand.",
     metaDescription:
@@ -499,16 +499,16 @@ export const equipment: Equipment[] = [
     summary:
       "Ultrasonic pulse-echo array for structural imaging, object detection, and defect detection in concrete.",
     metaDescription:
-      "Rent or buy the Proceq Pundit PD8050 ultrasonic pulse-echo system in Canada. Thickness, voids, delamination, and rebar imaging on an iPad.",
+      "Rent or buy the Proceq Pundit PD8050 ultrasonic pulse-echo system in Canada. Concrete thickness, voids, delamination, and rebar imaging on an iPad.",
     paragraphs: [
       "The Pundit PD8050 puts structural imaging, object detection, and defect detection into one ultrasonic pulse-echo instrument. It is for non-destructive concrete testing: cracks, voids, delamination, and other subsurface defects, without opening the structure.",
-      "In the field it shows real-time 2D and 3D imaging, with AI-assisted analysis and wireless operation, as described on the Smart Scanning product page. One unit covers thickness, defect detection, and a quality check.",
+      "In the field it shows real-time 2D and 3D imaging, with AI-assisted analysis and wireless operation, as described on the Smart Scanning product page. One unit covers concrete thickness, defect detection, and a quality check.",
       "Smart Scanning rents and sells the PD8050 across Canada.",
     ],
     highlights: [
       "Multi-channel ultrasonic pulse echo",
       "Real-time 2D and 3D imaging on an iPad",
-      "Thickness, voids, delamination, and closely spaced rebar",
+      "Concrete thickness, voids, delamination, and closely spaced rebar",
     ],
     specs: [
       {
@@ -543,7 +543,7 @@ export const equipment: Equipment[] = [
     applications: [
       "Void and delamination detection",
       "Bonding assessment",
-      "Thickness measurement",
+      "Concrete thickness measurement",
       "Honeycombing detection",
       "Fibre concrete",
       "Concrete hit prevention",
@@ -572,12 +572,12 @@ export const equipment: Equipment[] = [
     category: "Ultrasonic & Acoustic Testing (Pundit)",
     group: "Ultrasonic & Acoustic Testing (Pundit)",
     summary:
-      "A single wireless probe for pile integrity testing and impact-echo thickness and defect checks on concrete.",
+      "A single wireless probe for pile integrity testing and impact-echo concrete thickness and defect checks on concrete.",
     metaDescription:
-      "Rent or buy the Proceq PI8000 in Canada for pile integrity and impact-echo testing. One probe for pile length, slab thickness, voids, and delamination.",
+      "Rent or buy the Proceq PI8000 in Canada for pile integrity and impact-echo testing. One probe for pile length, concrete slab thickness, voids, and delamination.",
     paragraphs: [
-      "The PI8000 is an impact-echo and pile-integrity instrument. It is not a phased-array ultrasonic system. Screening Eagle describes it as one probe and app for concrete pile testing, concrete slab testing, thickness measurement, and defect detection.",
-      "For piles, it uses low-strain pile integrity testing to check quality, estimate length, and flag major defects early. For walls and slabs, impact echo checks thickness and looks for internal defects such as voids or delamination. Screening Eagle’s published range is a maximum impact-echo thickness of about 60 to 80 cm, depending on concrete quality and the impactor, and a pile length-to-diameter ratio of about 30 to 60, depending on the soil.",
+      "The PI8000 is an impact-echo and pile-integrity instrument. It is not a phased-array ultrasonic system. Screening Eagle describes it as one probe and app for concrete pile testing, concrete slab testing, concrete thickness measurement, and defect detection.",
+      "For piles, it uses low-strain pile integrity testing to check quality, estimate length, and flag major defects early. For walls and slabs, impact echo checks concrete thickness and looks for internal defects such as voids or delamination. Screening Eagle’s published range is a maximum impact-echo concrete thickness of about 60 to 80 cm, depending on concrete quality and the impactor, and a pile length-to-diameter ratio of about 30 to 60, depending on the soil.",
       "The probe is wireless. The app compares piles on one site, tags defects or objects, keeps a logbook, and can apply filter settings across piles of the same type. Smart Scanning rents and sells the PI8000 for bridge, building, and foundation work.",
     ],
     highlights: [
@@ -613,7 +613,7 @@ export const equipment: Equipment[] = [
           "Battery: standard AA, alkaline or rechargeable",
           "Dimensions: 85 × 56 × 59 mm",
           "Connections: Bluetooth Low Energy, USB-C for charging and updates",
-          "Impact-echo measuring range: maximum thickness about 60 to 80 cm, depending on concrete quality and the impactor selected",
+          "Impact-echo measuring range: maximum concrete thickness about 60 to 80 cm, depending on concrete quality and the impactor selected",
           "Pile-integrity measuring range: length-to-diameter ratio about 30 to 60, depending on soil conditions",
           "Standards cited by Screening Eagle: ASTM C1383 and ASTM D5882",
         ],

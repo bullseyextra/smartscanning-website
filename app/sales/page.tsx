@@ -7,7 +7,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Proceq Equipment Sales",
   description:
-    "Buy any authorized Proceq instrument Smart Scanning rents: GP8000, GP8000 Lite, GP8100, GP8800, GS8000, GS9000 GX1, Pundit PD8050, Pundit PI8000, and Profometer PM8000. Quotes from Winnipeg. No online checkout.",
+    "Buy any authorized Proceq instrument Smart Scanning rents: GP8000, GP8000 Lite, GP8100, GP8800, GS8000, GS9000 GX1, Pundit PD8050, Pundit PI8000, and Profometer PM8000. Quotes from Winnipeg.",
   alternates: { canonical: "/sales" },
   openGraph: {
     title: "Proceq Equipment Sales | Smart Scanning Canada",
@@ -29,10 +29,16 @@ export default function SalesPage() {
             Proceq NDT product sales
           </h1>
           <p className="mt-4 max-w-3xl text-lg text-muted">
-            Every instrument available to rent is also available to buy: the GP8000,
-            GP8000 Lite, GP8100, GP8800, GS8000, GS9000 GX1, Pundit PD8050, Pundit
-            PI8000, and Profometer PM8000. Ask for a quote at {site.phoneDisplay} or{" "}
-            {site.email}.
+            All Proceq NDT equipment is available for rent or purchase. For purchase
+            pricing please contact{" "}
+            <a className="text-link hover:text-lime" href={`mailto:${site.email}`}>
+              {site.email}
+            </a>{" "}
+            or call{" "}
+            <a className="text-link hover:text-lime" href={`tel:${site.phoneTel}`}>
+              {site.phoneDisplay}
+            </a>{" "}
+            and our sales team will be happy to help.
           </p>
           <ul className="mt-6 flex flex-wrap gap-3">
             {equipmentGroups.map((group) => (
