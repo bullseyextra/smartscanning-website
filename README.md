@@ -9,4 +9,4 @@ npm install
 npm run dev
 ```
 
-Rental and sales quotes are sent with a `mailto:` link to info@smartscanning.ca. The site does not take payment or publish prices.
+Rental and sales quotes are sent with a `mailto:` link to info@smartscanning.ca.

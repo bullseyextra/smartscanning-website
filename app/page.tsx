@@ -135,8 +135,7 @@ export default function HomePage() {
             <p className="mt-3 text-muted">
               Every instrument in the rental catalog is also for sale: the concrete GPR
               scanners, the GS8000 and GS9000 GX1, the Pundit PD8050, the Pundit PI8000,
-              and the Profometer PM8000. Quotes come from {site.email}. This site does
-              not list prices or take orders online.
+              and the Profometer PM8000. Quotes come from {site.email}.
             </p>
             <Link href="/sales" className="mt-5 inline-flex font-semibold text-link hover:text-lime">
               See equipment for sale
