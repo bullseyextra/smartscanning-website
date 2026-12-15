@@ -100,7 +100,7 @@ export default function HomePage() {
           {[
             ["Authorized Proceq", "Dealer and rental provider for the Screening Eagle NDT line in Canada."],
             ["50+ years", "Combined GPR experience on staff, from field locating and structural scanning."],
-            ["Canada-wide", "Short term rentals, long term rentals or sales Nation wide. Where you need it. When you need it."],
+            ["Canada-wide", "Short-term rentals, long-term rentals or sales nationwide. Where you need it. When you need it."],
           ].map(([title, text]) => (
             <div key={title} className="border-l-4 border-lime pl-4">
               <h2 className="font-display text-2xl font-bold text-text">{title}</h2>
@@ -148,8 +148,8 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 py-16 md:px-6">
           <h2 className="font-display text-4xl font-bold">Equipment highlights</h2>
           <p className="mt-3 max-w-3xl text-lg text-muted">
-            Authorized Proceq instruments. The highest quality equipment for your Non
-            Destructive Testing needs.
+            Authorized Proceq instruments. The highest quality equipment for your
+            non-destructive testing needs.
           </p>
           <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {equipment.map((item) => (
@@ -195,7 +195,7 @@ export default function HomePage() {
               <li>
                 <strong className="text-text">The right unit, not a generic radar.</strong>{" "}
                 Concrete GPR, a 50-channel utility array, pulse echo, impact echo, and a
-                cover meter are different tools. We help you chose the right one for your project.
+                cover meter are different tools. We help you choose the right one for your project.
               </li>
               <li>
                 <strong className="text-text">People who have run GPR.</strong> Our team
@@ -238,7 +238,7 @@ export default function HomePage() {
           </figure>
         </div>
       </section>
-      <CtaBand body="When you're dealing with Smart Scanning, you're dealing with people that use this equipment day in and day out. Real People. Real experience. Real advice." />
+      <CtaBand body="When you're dealing with Smart Scanning, you're dealing with people that use this equipment day in and day out. Real people. Real experience. Real advice." />
     </>
   );
 }
