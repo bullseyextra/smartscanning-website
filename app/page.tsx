@@ -24,15 +24,15 @@ export const metadata: Metadata = {
 const industries = [
   {
     title: "Concrete and structures",
-    text: "Rebar, post-tension cables, conduits, cover depth, concrete thickness, and defects before anyone drills or cores.",
+    text: "Identify rebar, post-tension cables, conduits, cover depth, concrete thickness, and defects before anyone drills or cores.",
   },
   {
-    title: "Utilities and SUE",
+    title: "Utilities and SUE (subsurface utility engineering)",
     text: "GS8000 and GS9000 surveys for buried pipes, cables, and other obstructions on construction sites.",
   },
   {
     title: "Bridges, decks, and tunnels",
-    text: "Bridge-deck and large-slab programs with GPR arrays, pulse echo, or impact echo, depending on the question.",
+    text: "Investigate bridge-deck and large-slab programs with GPR arrays, pulse echo, or impact echo, depending on the question.",
   },
   {
     title: "Roads and pavement",
@@ -44,7 +44,7 @@ const industries = [
   },
   {
     title: "Geotechnical and investigation",
-    text: "Soil layers, tanks, and other buried targets called out on the GS8000 application list.",
+    text: "Identify soil layers, underground storage tanks, buried foundations and other large objects below the surface.",
   },
 ];
 
@@ -100,7 +100,7 @@ export default function HomePage() {
           {[
             ["Authorized Proceq", "Dealer and rental provider for the Screening Eagle NDT line in Canada."],
             ["50+ years", "Combined GPR experience on staff, from field locating and structural scanning."],
-            ["Canada-wide", "Short rentals and purchases quoted from the Winnipeg desk."],
+            ["Canada-wide", "Short term rentals, long term rentals or sales Nation wide. Where you need it. When you need it."],
           ].map(([title, text]) => (
             <div key={title} className="border-l-4 border-lime pl-4">
               <h2 className="font-display text-2xl font-bold text-text">{title}</h2>
@@ -148,8 +148,8 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 py-16 md:px-6">
           <h2 className="font-display text-4xl font-bold">Equipment highlights</h2>
           <p className="mt-3 max-w-3xl text-lg text-muted">
-            Authorized Proceq instruments. Specifications on each page come from the
-            Smart Scanning product sheets or Screening Eagle&apos;s public pages.
+            Authorized Proceq instruments. The highest quality equipment for your Non
+            Destructive Testing needs.
           </p>
           <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {equipment.map((item) => (
@@ -195,17 +195,18 @@ export default function HomePage() {
               <li>
                 <strong className="text-text">The right unit, not a generic radar.</strong>{" "}
                 Concrete GPR, a 50-channel utility array, pulse echo, impact echo, and a
-                cover meter are different tools. We help you pick one.
+                cover meter are different tools. We help you chose the right one for your project.
               </li>
               <li>
-                <strong className="text-text">People who have run GPR.</strong> Staff
-                bring more than 50 years of combined ground penetrating radar experience
+                <strong className="text-text">People who have run GPR.</strong> Our team
+                brings more than 50 years of combined ground penetrating radar experience
                 from Structure Scan&apos;s field work.
               </li>
               <li>
-                <strong className="text-text">Training with the rental.</strong> Setup,
-                app workflow, and what the scan can and cannot show, before the unit
-                leaves.
+                <strong className="text-text">Training with the rental.</strong> Our team
+                can help you determine what the equipment can, and cannot tell you before
+                we ship, to ensure that you have the right equipment along with knowledge
+                to use it when you get to site.
               </li>
               <li>
                 <strong className="text-text">One phone number.</strong>{" "}
@@ -237,7 +238,7 @@ export default function HomePage() {
           </figure>
         </div>
       </section>
-      <CtaBand />
+      <CtaBand body="When you're dealing with Smart Scanning, you're dealing with people that use this equipment day in and day out. Real People. Real experience. Real advice." />
     </>
   );
 }
