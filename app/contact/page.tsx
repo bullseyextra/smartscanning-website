@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact Smart Scanning Canada",
     description:
-      "Rent or buy quotes for the full authorized Proceq lineup. Winnipeg office, Canada-wide delivery.",
+      "Rent or buy quotes for the full authorized Proceq lineup, with Canada-wide delivery.",
     url: "/contact",
   },
 };
@@ -33,7 +33,7 @@ export default function ContactPage() {
           </h1>
           <p className="mt-4 max-w-3xl text-lg text-muted">
             Rental quotes, purchase questions, and training requests all come through
-            the Winnipeg desk.
+            our team.
           </p>
         </div>
       </section>
@@ -51,7 +51,7 @@ export default function ContactPage() {
             </div>
           </div>
           <aside className="md:col-span-2">
-            <h2 className="font-display text-3xl font-bold">Winnipeg office</h2>
+            <h2 className="font-display text-3xl font-bold">Our office</h2>
             <address className="mt-4 space-y-2 text-lg not-italic text-muted">
               <p>
                 {site.street}
@@ -68,7 +68,7 @@ export default function ContactPage() {
             <figure className="mt-6 overflow-hidden rounded-2xl border border-white/10">
               <Image
                 src="/images/contact-photo.jpg"
-                alt="Smart Scanning service truck parked outside the Winnipeg office, with a concrete GPR kit and an iPad on the tailgate"
+                alt="Smart Scanning service truck parked outside the office, with a concrete GPR kit and an iPad on the tailgate"
                 width={1600}
                 height={1200}
                 className="h-auto w-full"

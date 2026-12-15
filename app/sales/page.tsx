@@ -7,7 +7,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Proceq Equipment Sales",
   description:
-    "Buy any authorized Proceq instrument Smart Scanning rents: GP8000, GP8000 Lite, GP8100, GP8800, GS8000, GS9000 GX1, Pundit PD8050, Pundit PI8000, and Profometer PM8000. Quotes from Winnipeg.",
+    "Buy any authorized Proceq instrument Smart Scanning rents: GP8000, GP8000 Lite, GP8100, GP8800, GS8000, GS9000 GX1, Pundit PD8050, Pundit PI8000, and Profometer PM8000.",
   alternates: { canonical: "/sales" },
   openGraph: {
     title: "Proceq Equipment Sales | Smart Scanning Canada",

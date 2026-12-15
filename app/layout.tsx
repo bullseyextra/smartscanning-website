@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     template: "%s | Smart Scanning Canada",
   },
   description:
-    "Canada's exclusive source for authorized Proceq NDT rentals and sales. GPR, ultrasonic, impact-echo, and cover-meter equipment from Winnipeg, shipped where the job is.",
+    "Canada's exclusive source for authorized Proceq NDT rentals and sales. GPR, ultrasonic, impact-echo, and cover-meter equipment, shipped where the job is.",
   applicationName: "Smart Scanning Canada",
   openGraph: {
     type: "website",
