@@ -63,7 +63,7 @@ export function localBusinessJsonLd(siteUrl: string) {
       name: site.countryName,
     },
     description:
-      "Canada's exclusive source for authorized Proceq NDT rentals and sales. Smart Scanning rents and sells concrete and utility GPR plus ultrasonic, impact-echo, and cover-meter instruments, with training and guidance from Winnipeg.",
+      "Canada's exclusive source for authorized Proceq NDT rentals and sales. Smart Scanning rents and sells concrete and utility GPR plus ultrasonic, impact-echo, and cover-meter instruments, with training and guidance from our team.",
     sameAs: [site.youtube],
   };
 }

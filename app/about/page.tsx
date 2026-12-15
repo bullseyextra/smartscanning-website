@@ -8,7 +8,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About Smart Scanning",
   description:
-    "Smart Scanning is Canada's authorized Proceq NDT dealer and rental provider, a sister company of Structure Scan Inc. and MB1Call, based in Winnipeg.",
+    "Smart Scanning is Canada's authorized Proceq NDT dealer and rental provider, a sister company of Structure Scan Inc. and MB1Call.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About Smart Scanning Canada",

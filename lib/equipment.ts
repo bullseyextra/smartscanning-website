@@ -204,7 +204,7 @@ export const equipment: Equipment[] = [
     paragraphs: [
       "The GP8100 is a portable concrete GPR array for crews who need to cover width quickly and still collect dense data. It is highly productive for object detection and superior data collection.",
       "A superline scan shows objects across the array in one view, so one pass can take the place of several overlapping lines. Area scans use a flexible grid, and you watch the scan on a compatible Apple iPad.",
-      "Smart Scanning rents and sells the GP8100. Ask us in Winnipeg about availability before you book a deck, slab, or parking-garage program.",
+      "Smart Scanning rents and sells the GP8100. Ask our team about availability before you book a deck, slab, or parking-garage program.",
     ],
     highlights: [
       "Large scan width, high scan rate, and strong penetration for an array of this size",

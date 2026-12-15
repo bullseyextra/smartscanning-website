@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Smart Scanning Canada | Authorized Proceq NDT Rentals",
     description:
-      "Where you need it. When you need it. Authorized Proceq GPR and NDT rentals and sales from Winnipeg.",
+      "Where you need it. When you need it. Authorized Proceq GPR and NDT rentals and sales.",
     url: "/",
   },
 };
