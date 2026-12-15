@@ -238,7 +238,7 @@ export default function HomePage() {
           </figure>
         </div>
       </section>
-      <CtaBand body="When you're dealing with Smart Scanning, you're dealing with people that use this equipment day in and day out. Real people. Real experience. Real advice." />
+      <CtaBand />
     </>
   );
 }
