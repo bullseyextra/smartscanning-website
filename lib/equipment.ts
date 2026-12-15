@@ -64,9 +64,9 @@ export const equipment: Equipment[] = [
     summary:
       "Portable concrete GPR for inspections and structural imaging with stepped-frequency continuous-wave radar.",
     metaDescription:
-      "Rent or buy the Proceq GP8000 concrete GPR from Smart Scanning Canada. SFCW radar, up to 150 cm penetration, for rebar, cables, and slab imaging.",
+      "Rent or buy the Proceq GP8000 concrete GPR from Smart Scanning Canada. Stepped frequency continuous wave radar, up to 150 cm penetration, for rebar, cables, and slab imaging.",
     paragraphs: [
-      "The GP8000 is a portable concrete GPR. Smart Scanning offers it for faster concrete inspections and structural imaging with stepped-frequency continuous-wave (SFCW) ground penetrating radar.",
+      "The GP8000 is a portable concrete GPR. Smart Scanning offers it for faster concrete inspections and structural imaging with stepped frequency continuous wave ground penetrating radar.",
       "It is a single probe with deep penetration and fine resolution in one scan, a straightforward on-screen workflow, and handling suited to slabs, walls, and elevated work. A compatible Apple iPad is the display, using the Proceq GPR app.",
       "Smart Scanning rents and sells the GP8000 across Canada and can walk a crew through setup before the unit goes to site.",
     ],
@@ -98,7 +98,7 @@ export const equipment: Equipment[] = [
       {
         title: "Technical specifications",
         items: [
-          "Radar technology: stepped-frequency continuous-wave (SFCW) GPR",
+          "Radar technology: stepped frequency continuous wave GPR",
           "Modulated frequency range: 200–4000 MHz",
           "Penetration depth: up to 150 cm / 60 in",
           "Battery: flight-safe, removable pack, 8× AA (NiMH)",
@@ -172,7 +172,7 @@ export const equipment: Equipment[] = [
       {
         title: "Technical specifications",
         items: [
-          "Radar technology: stepped-frequency continuous-wave (SFCW) GPR",
+          "Radar technology: stepped frequency continuous wave GPR",
           "Modulated frequency range: 200–4000 MHz",
           "Penetration depth: 80 cm / 31.5 in",
           "Battery: flight-safe, removable pack, 8× AA (NiMH)",
@@ -238,7 +238,7 @@ export const equipment: Equipment[] = [
       {
         title: "Technical specifications",
         items: [
-          "Radar technology: stepped-frequency continuous-wave (SFCW) GPR",
+          "Radar technology: stepped frequency continuous wave GPR",
           "Modulated frequency range: 400–4000 MHz",
           "Penetration depth: 80 cm / 31.5 in",
           "Battery: flight-safe, removable pack, 8× AA (NiMH)",
@@ -270,16 +270,16 @@ export const equipment: Equipment[] = [
     category: "Handheld GPR Scanners",
     group: "Handheld GPR Scanners",
     summary:
-      "Handheld wireless concrete GPR for inspections in tight spots, using SFCW radar that fits in the palm of your hand.",
+      "Handheld wireless concrete GPR for inspections in tight spots, using stepped frequency continuous wave radar that fits in the palm of your hand.",
     metaDescription:
-      "Rent or buy the Proceq GP8800 handheld concrete GPR in Canada. Wireless SFCW radar, 400–6000 MHz, 65 cm penetration, for tight and congested concrete.",
+      "Rent or buy the Proceq GP8800 handheld concrete GPR in Canada. Wireless stepped frequency continuous wave radar, 400–6000 MHz, 65 cm penetration, for tight and congested concrete.",
     paragraphs: [
       "The GP8800 is a handheld concrete GPR. Screening Eagle describes it as the wireless stepped-frequency continuous-wave instrument for concrete inspection and structural imaging that fits in the palm of your hand.",
       "It is the unit to reach for in tight and congested space: corners, congested slabs, and positions where a larger wheeled probe is awkward. A cross-polarized antenna and a wireless wheel can be reconfigured without tools, including trailing and side-car setups. The display is a compatible Apple iPad, with USB-C tethering available where Wi-Fi is restricted.",
       "Smart Scanning rents and sells the GP8800 across Canada. The published hardware specs below are from Screening Eagle’s GP8800 page, so this listing describes the handheld unit itself.",
     ],
     highlights: [
-      "Wireless handheld SFCW GPR",
+      "Wireless handheld stepped frequency continuous wave GPR",
       "Built for tight and congested measuring positions",
       "Cross-polarization with a reconfigurable wireless wheel",
     ],
@@ -305,7 +305,7 @@ export const equipment: Equipment[] = [
       {
         title: "Technical specifications",
         items: [
-          "Radar technology: stepped-frequency continuous-wave (SFCW) GPR",
+          "Radar technology: stepped frequency continuous wave GPR",
           "Modulated frequency range: 400–6000 MHz",
           "Penetration depth: 65 cm / 25.6 in",
           "Battery options published by Screening Eagle: removable Li-ion pack, and a flight-safe removable pack using 4× AA (NiMH)",

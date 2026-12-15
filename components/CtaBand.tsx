@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 
 export function CtaBand({
   title = "Tell us the job. We will match the instrument.",
-  body = "Rental quotes, purchase questions, and training requests go to the Winnipeg desk.",
+  body = "When you're dealing with Smart Scanning, you're dealing with people that use this equipment day in and day out. Real people. Real experience. Real advice.",
 }: {
   title?: string;
   body?: string;
