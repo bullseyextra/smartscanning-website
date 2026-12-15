@@ -70,7 +70,10 @@ export default function SalesPage() {
           </section>
         );
       })}
-      <CtaBand title="Ask for a purchase quote" />
+      <CtaBand
+        title="Ask for a purchase quote"
+        body="Tell us which instrument you want to buy, where it will live, and whether you also need training on the app."
+      />
     </>
   );
 }
