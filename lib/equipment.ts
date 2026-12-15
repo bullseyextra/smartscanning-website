@@ -66,7 +66,7 @@ export const equipment: Equipment[] = [
     metaDescription:
       "Rent or buy the Proceq GP8000 concrete GPR from Smart Scanning Canada. Stepped frequency continuous wave radar, up to 150 cm penetration, for rebar, cables, and slab imaging.",
     paragraphs: [
-      "The GP8000 is a portable concrete GPR for inspections and structural imaging. It uses stepped frequency continuous wave radar, and it is meant to get that work done faster.",
+      "The GP8000 is a portable concrete GPR that uses stepped frequency continuous wave radar for faster concrete inspections and structural imaging.",
       "One probe gives you deep penetration and high resolution in a single scan. The on-screen workflow is straightforward, and the handling suits slabs, walls, and elevated work. You view the scan on a compatible Apple iPad with the Proceq GPR app.",
       "Smart Scanning rents and sells the GP8000 across Canada, and we can walk your crew through setup before the unit goes to site.",
     ],
@@ -275,7 +275,7 @@ export const equipment: Equipment[] = [
       "Rent or buy the Proceq GP8800 handheld concrete GPR in Canada. Wireless stepped frequency continuous wave radar, 400–6000 MHz, 65 cm penetration, for tight and congested concrete.",
     paragraphs: [
       "The GP8800 is a handheld concrete GPR. It is a wireless stepped frequency continuous wave instrument for concrete inspection and structural imaging, and it fits in the palm of your hand.",
-      "Reach for it in tight, congested space: corners, crowded slabs, and spots where a larger wheeled probe is awkward. The cross-polarized antenna and wireless wheel can be set up again without tools, including trailing and side-car setups. The display is a compatible Apple iPad, and USB-C tethering is available where Wi-Fi is restricted.",
+      "Reach for it in tight, congested space: corners, crowded slabs, and spots where a larger wheeled probe is awkward. The cross-polarized antenna and wireless wheel can be reconfigured without tools, including trailing and side-car setups. The display is a compatible Apple iPad, and USB-C tethering is available where Wi-Fi is restricted.",
       "Smart Scanning rents and sells the GP8800 across Canada.",
     ],
     highlights: [
