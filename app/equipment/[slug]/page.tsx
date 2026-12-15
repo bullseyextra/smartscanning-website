@@ -168,11 +168,6 @@ export default async function EquipmentPage(props: PageProps<"/equipment/[slug]"
       <section className="bg-charcoal">
         <div className="mx-auto max-w-6xl px-4 py-14 md:px-6">
           <h2 className="font-display text-3xl font-bold">Specifications</h2>
-          <p className="mt-2 max-w-3xl text-muted">
-            Figures below are taken from Smart Scanning&apos;s product pages or from
-            Screening Eagle&apos;s public product sheets. Where a number is not
-            published, it is left off.
-          </p>
           <div className="mt-8 grid gap-6 md:grid-cols-2">
             {item.specs.map((group) => (
               <section key={group.title} className="rounded-2xl bg-ink p-5">

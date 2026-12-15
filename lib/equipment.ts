@@ -62,16 +62,16 @@ export const equipment: Equipment[] = [
     category: "Handheld GPR Scanners",
     group: "Handheld GPR Scanners",
     summary:
-      "Portable concrete GPR for inspections and structural imaging with stepped-frequency continuous-wave radar.",
+      "A portable concrete GPR for inspections and structural imaging, using stepped frequency continuous wave radar.",
     metaDescription:
       "Rent or buy the Proceq GP8000 concrete GPR from Smart Scanning Canada. Stepped frequency continuous wave radar, up to 150 cm penetration, for rebar, cables, and slab imaging.",
     paragraphs: [
-      "The GP8000 is a portable concrete GPR. Smart Scanning offers it for faster concrete inspections and structural imaging with stepped frequency continuous wave ground penetrating radar.",
-      "It is a single probe with deep penetration and fine resolution in one scan, a straightforward on-screen workflow, and handling suited to slabs, walls, and elevated work. A compatible Apple iPad is the display, using the Proceq GPR app.",
-      "Smart Scanning rents and sells the GP8000 across Canada and can walk a crew through setup before the unit goes to site.",
+      "The GP8000 is a portable concrete GPR for inspections and structural imaging. It uses stepped frequency continuous wave radar, and it is meant to get that work done faster.",
+      "One probe gives you deep penetration and high resolution in a single scan. The on-screen workflow is straightforward, and the handling suits slabs, walls, and elevated work. You view the scan on a compatible Apple iPad with the Proceq GPR app.",
+      "Smart Scanning rents and sells the GP8000 across Canada, and we can walk your crew through setup before the unit goes to site.",
     ],
     highlights: [
-      "Deep penetration and resolution in a single GPR probe",
+      "Deep penetration and high resolution in a single GPR probe",
       "User interface aimed at faster concrete assessment",
       "Handling suited to everyday scanning positions",
     ],
@@ -138,16 +138,16 @@ export const equipment: Equipment[] = [
     category: "Handheld GPR Scanners",
     group: "Handheld GPR Scanners",
     summary:
-      "A simpler concrete scanner for fast detection of rebar, live wires, and other objects.",
+      "A simpler concrete scanner for finding rebar, live wires, and other objects quickly.",
     metaDescription:
       "Rent or buy the Proceq GP8000 Lite concrete scanner in Canada. Line and small area scans for rebar, live wires, and other objects, with 80 cm penetration.",
     paragraphs: [
-      "The GP8000 Lite is the easy-to-use concrete scanner in the GP8000 family, built for fast detection of rebar, live wires, and other objects rather than the full imaging workflow of the GP8000.",
-      "It uses the same class of stepped-frequency continuous-wave radar and the same compact probe size, with a shorter published penetration depth and a smaller area-scan limit. Export from the live Smart Scanning sheet is an iPad screenshot.",
-      "It is available to rent or buy from Smart Scanning when a crew needs a straightforward concrete check without the larger data set of the full GP8000.",
+      "The GP8000 Lite is the easier scanner in the GP8000 family. It is built to find rebar, live wires, and other objects quickly, rather than to run the full imaging workflow of the GP8000.",
+      "It uses the same class of stepped frequency continuous wave radar and the same compact probe size, with a shorter penetration depth and a smaller area-scan limit.",
+      "Rent or buy it from Smart Scanning when you want a straightforward concrete check and do not need the larger data set of the full GP8000.",
     ],
     highlights: [
-      "Radar penetration and resolution in a compact probe",
+      "Radar penetration and high resolution in a compact probe",
       "Interface aimed at faster detection",
       "Comfortable handling across typical scan positions",
     ],
@@ -198,13 +198,13 @@ export const equipment: Equipment[] = [
     category: "Handheld GPR Scanners",
     group: "Handheld GPR Scanners",
     summary:
-      "Portable concrete GPR array for quick object detection and dense data collection in one pass.",
+      "A portable concrete GPR array for finding objects quickly and collecting dense data in one pass.",
     metaDescription:
       "Rent or buy the Proceq GP8100 concrete GPR array from Smart Scanning Canada. Wide superline scans, 400–4000 MHz, and area scans up to 100 m².",
     paragraphs: [
-      "The GP8100 is a portable concrete GPR array for crews who need to cover width quickly and still collect dense data. Smart Scanning describes it as a highly productive unit for object detection and superior data collection.",
-      "A superline scan shows objects across the array in one view, so a single pass can replace several overlapping lines. Area scans use a flexible grid. The display is a compatible Apple iPad.",
-      "Smart Scanning rents and sells the GP8100. Ask Winnipeg for availability before you book a deck, slab, or parking-garage program.",
+      "The GP8100 is a portable concrete GPR array for crews who need to cover width quickly and still collect dense data. It is highly productive for object detection and superior data collection.",
+      "A superline scan shows objects across the array in one view, so one pass can take the place of several overlapping lines. Area scans use a flexible grid, and you watch the scan on a compatible Apple iPad.",
+      "Smart Scanning rents and sells the GP8100. Ask us in Winnipeg about availability before you book a deck, slab, or parking-garage program.",
     ],
     highlights: [
       "Large scan width, high scan rate, and strong penetration for an array of this size",
@@ -270,13 +270,13 @@ export const equipment: Equipment[] = [
     category: "Handheld GPR Scanners",
     group: "Handheld GPR Scanners",
     summary:
-      "Handheld wireless concrete GPR for inspections in tight spots, using stepped frequency continuous wave radar that fits in the palm of your hand.",
+      "A handheld wireless concrete GPR for tight spots, using stepped frequency continuous wave radar that fits in the palm of your hand.",
     metaDescription:
       "Rent or buy the Proceq GP8800 handheld concrete GPR in Canada. Wireless stepped frequency continuous wave radar, 400–6000 MHz, 65 cm penetration, for tight and congested concrete.",
     paragraphs: [
-      "The GP8800 is a handheld concrete GPR. Screening Eagle describes it as the wireless stepped-frequency continuous-wave instrument for concrete inspection and structural imaging that fits in the palm of your hand.",
-      "It is the unit to reach for in tight and congested space: corners, congested slabs, and positions where a larger wheeled probe is awkward. A cross-polarized antenna and a wireless wheel can be reconfigured without tools, including trailing and side-car setups. The display is a compatible Apple iPad, with USB-C tethering available where Wi-Fi is restricted.",
-      "Smart Scanning rents and sells the GP8800 across Canada. The published hardware specs below are from Screening Eagle’s GP8800 page, so this listing describes the handheld unit itself.",
+      "The GP8800 is a handheld concrete GPR. It is a wireless stepped frequency continuous wave instrument for concrete inspection and structural imaging, and it fits in the palm of your hand.",
+      "Reach for it in tight, congested space: corners, crowded slabs, and spots where a larger wheeled probe is awkward. The cross-polarized antenna and wireless wheel can be set up again without tools, including trailing and side-car setups. The display is a compatible Apple iPad, and USB-C tethering is available where Wi-Fi is restricted.",
+      "Smart Scanning rents and sells the GP8800 across Canada.",
     ],
     highlights: [
       "Wireless handheld stepped frequency continuous wave GPR",
@@ -351,14 +351,14 @@ export const equipment: Equipment[] = [
     category: "Subsurface / Utility Mapping GPR",
     group: "Subsurface / Utility Mapping GPR",
     summary:
-      "Stepped-frequency utility GPR for locating buried utilities and mapping subsurface features in real time.",
+      "A stepped frequency utility GPR for locating buried utilities and mapping subsurface features while you watch the scan in real time.",
     metaDescription:
       "Rent or buy the Proceq GS8000 utility GPR from Smart Scanning Canada. Real-time 2D and 3D subsurface scans for utilities, pavement, and site investigation.",
     paragraphs: [
-      "The Proceq GS8000 is a ground penetrating radar for fast subsurface utility detection and mapping. Stepped-frequency radar gives high-resolution imaging for buried utilities, infrastructure condition, and other non-destructive investigations.",
-      "Operators scan larger areas while watching the data in real time in the Proceq GPR Subsurface app. The software shows 2D and 3D views so a crew can pick out pipes, conduits, cables, voids, and structural elements without opening the ground.",
-      "The cart is used for subsurface utility engineering (SUE), construction investigations, road and pavement work, and infrastructure inspections. The point of the survey is to cut the chance of a utility strike and to give engineers and contractors a clearer picture before they dig.",
-      "It is compact enough to deploy for a single job. Smart Scanning rents and sells the GS8000 across Canada.",
+      "The Proceq GS8000 is a ground penetrating radar for finding and mapping buried utilities quickly. Stepped frequency radar gives high resolution imaging of buried utilities, infrastructure condition, and other non-destructive investigations.",
+      "You can cover larger areas and watch the data in real time in the Proceq GPR Subsurface app. The software shows 2D and 3D views, so a crew can pick out pipes, conduits, cables, voids, and structural elements without opening the ground.",
+      "The cart is used for subsurface utility engineering (SUE), construction investigations, road and pavement work, and infrastructure inspections. The survey lowers the chance of a utility strike and gives engineers and contractors a clearer picture before they dig.",
+      "It is compact enough to take out for a single job. Smart Scanning rents and sells the GS8000 across Canada.",
     ],
     highlights: [
       "Real-time 2D and 3D imaging in the Proceq GPR Subsurface app",
@@ -410,13 +410,13 @@ export const equipment: Equipment[] = [
     category: "Subsurface / Utility Mapping GPR",
     group: "Subsurface / Utility Mapping GPR",
     summary:
-      "50-channel dual-polarization GPR with GNSS for large-area utility, pavement, bridge deck, and concrete surveys.",
+      "A 50-channel dual-polarization GPR with GNSS for large-area surveys of utilities, pavement, bridge decks, and concrete.",
     metaDescription:
       "Rent or buy the Proceq GS9000 GX1 in Canada. A 50-channel GPR array with GNSS, 500–3000 MHz, for utilities, bridge decks, and pavement.",
     paragraphs: [
-      "The Proceq GS9000 GX1 is a multichannel ground penetrating radar for infrastructure work that covers a lot of ground. A 50-channel, dual-polarization antenna array and stepped-frequency radar collect high-resolution data for utility locating, concrete scanning, bridge deck inspection, and pavement analysis.",
-      "The published frequency range is 500–3000 MHz, aimed at shallow and mid-depth targets. The system collects up to 27,500 scans per second and integrates GNSS so surveys are georeferenced. With the Proceq GPR Subsurface app, crews can watch 3D subsurface data in the field instead of leaving all of the interpretation for the office.",
-      "The platform is built for job sites: IP65 protection, carbon-fiber construction, and hot-swappable batteries. Smart Scanning rents and sells the GS9000 GX1 for large-area inspections and subsurface utility engineering.",
+      "The Proceq GS9000 GX1 is a multichannel ground penetrating radar for infrastructure work that covers a lot of ground. A 50-channel, dual-polarization antenna array and stepped frequency radar collect high resolution data for utility locating, concrete scanning, bridge deck inspection, and pavement analysis.",
+      "The frequency range is 500–3000 MHz, for shallow and mid-depth targets. The system collects up to 27,500 scans per second and uses GNSS so surveys are georeferenced. With the Proceq GPR Subsurface app, a crew can watch 3D subsurface data in the field instead of leaving all of the interpretation for the office.",
+      "It is built for job sites: IP65 protection, carbon-fiber construction, and hot-swappable batteries. Smart Scanning rents and sells the GS9000 GX1 for large-area inspections and subsurface utility engineering.",
     ],
     highlights: [
       "50-channel dual-polarization array",
@@ -497,12 +497,12 @@ export const equipment: Equipment[] = [
     category: "Ultrasonic & Acoustic Testing (Pundit)",
     group: "Ultrasonic & Acoustic Testing (Pundit)",
     summary:
-      "Ultrasonic pulse-echo array for structural imaging, object detection, and defect detection in concrete.",
+      "An ultrasonic pulse-echo array for structural imaging and for finding objects and defects in concrete.",
     metaDescription:
       "Rent or buy the Proceq Pundit PD8050 ultrasonic pulse-echo system in Canada. Concrete thickness, voids, delamination, and rebar imaging on an iPad.",
     paragraphs: [
-      "The Pundit PD8050 puts structural imaging, object detection, and defect detection into one ultrasonic pulse-echo instrument. It is for non-destructive concrete testing: cracks, voids, delamination, and other subsurface defects, without opening the structure.",
-      "In the field it shows real-time 2D and 3D imaging, with AI-assisted analysis and wireless operation, as described on the Smart Scanning product page. One unit covers concrete thickness, defect detection, and a quality check.",
+      "The Pundit PD8050 brings structural imaging, object detection, and defect detection together in one ultrasonic pulse-echo instrument. Use it for non-destructive concrete testing: cracks, voids, delamination, and other subsurface defects, without opening the structure.",
+      "In the field you see real-time 2D and 3D imaging, with AI-assisted analysis and wireless operation. One unit covers concrete thickness, defect detection, and a quality check.",
       "Smart Scanning rents and sells the PD8050 across Canada.",
     ],
     highlights: [
@@ -572,13 +572,13 @@ export const equipment: Equipment[] = [
     category: "Ultrasonic & Acoustic Testing (Pundit)",
     group: "Ultrasonic & Acoustic Testing (Pundit)",
     summary:
-      "A single wireless probe for pile integrity testing and impact-echo concrete thickness and defect checks on concrete.",
+      "One wireless probe for pile integrity testing, and for impact-echo checks of concrete thickness and defects.",
     metaDescription:
       "Rent or buy the Proceq PI8000 in Canada for pile integrity and impact-echo testing. One probe for pile length, concrete slab thickness, voids, and delamination.",
     paragraphs: [
-      "The PI8000 is an impact-echo and pile-integrity instrument. It is not a phased-array ultrasonic system. Screening Eagle describes it as one probe and app for concrete pile testing, concrete slab testing, concrete thickness measurement, and defect detection.",
-      "For piles, it uses low-strain pile integrity testing to check quality, estimate length, and flag major defects early. For walls and slabs, impact echo checks concrete thickness and looks for internal defects such as voids or delamination. Screening Eagle’s published range is a maximum impact-echo concrete thickness of about 60 to 80 cm, depending on concrete quality and the impactor, and a pile length-to-diameter ratio of about 30 to 60, depending on the soil.",
-      "The probe is wireless. The app compares piles on one site, tags defects or objects, keeps a logbook, and can apply filter settings across piles of the same type. Smart Scanning rents and sells the PI8000 for bridge, building, and foundation work.",
+      "The PI8000 is an impact-echo and pile-integrity instrument, not a phased-array ultrasonic system. One probe and app cover concrete pile testing, concrete slab testing, concrete thickness measurement, and defect detection.",
+      "For piles, low-strain pile integrity testing checks quality, estimates length, and flags major defects early. For walls and slabs, impact echo checks concrete thickness and looks for internal defects such as voids or delamination. The maximum impact-echo concrete thickness is about 60 to 80 cm, depending on concrete quality and the impactor, and the pile length-to-diameter ratio is about 30 to 60, depending on the soil.",
+      "The probe is wireless. The app compares piles on one site, tags defects or objects, keeps a logbook, and can apply the same filter settings across piles of the same type. Smart Scanning rents and sells the PI8000 for bridge, building, and foundation work.",
     ],
     highlights: [
       "One probe for pile integrity and impact echo",
@@ -642,13 +642,13 @@ export const equipment: Equipment[] = [
     category: "Rebar & Cover Meters",
     group: "Rebar & Cover Meters",
     summary:
-      "Eddy-current cover meter for locating rebar and measuring concrete cover with the Profometer app.",
+      "An eddy-current cover meter for locating rebar and measuring concrete cover with the Profometer app.",
     metaDescription:
       "Rent or buy the Proceq Profometer PM8000 cover meter from Smart Scanning Canada. Eddy-current rebar location, cover measurement, and iPad mapping before you drill or cut.",
     paragraphs: [
-      "The Profometer PM8000 is a concrete cover meter for locating reinforcing steel and measuring cover depth. A handheld sensor pairs with the Proceq Profometer app on an iPad so the crew can see and map rebar as they scan.",
-      "It is the tool engineers, contractors, and inspectors use before drilling, coring, or cutting, and when a structural assessment needs cover readings and a layout they can document.",
-      "Smart Scanning rents and sells the Profometer PM8000. It uses eddy current, not radar, so it complements a GP-series GPR when the question is cover depth and bar layout rather than a full subsurface image.",
+      "The Profometer PM8000 is a concrete cover meter for locating reinforcing steel and measuring cover depth. The handheld sensor pairs with the Proceq Profometer app on an iPad, so you can see and map rebar as you scan.",
+      "Engineers, contractors, and inspectors use it before drilling, coring, or cutting, and when a structural assessment needs cover readings and a layout they can document.",
+      "Smart Scanning rents and sells the Profometer PM8000. It uses eddy current, not radar, so it sits alongside a GP-series GPR when the question is cover depth and bar layout rather than a full subsurface image.",
     ],
     highlights: [
       "Rebar location and concrete cover in one handheld sensor",
