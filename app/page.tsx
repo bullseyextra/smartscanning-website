@@ -98,8 +98,8 @@ export default function HomePage() {
       <section className="bg-charcoal">
         <div className="mx-auto grid max-w-6xl gap-6 px-4 py-12 md:grid-cols-3 md:px-6">
           {[
-            ["Authorized Proceq", "Dealer and rental provider for the Screening Eagle NDT line in Canada."],
-            ["50+ years", "Combined GPR experience on staff, from field locating and structural scanning."],
+            ["Authorized Proceq Dealer", "We are Canada's authorized dealer and rental hub for all Proceq concrete NDT equipment."],
+            ["50+ years of industry experience", "Our team has over 50 years of experience in GPR, utility locating and other non-destructive testing methods."],
             ["Canada-wide", "Short-term rentals, long-term rentals or sales nationwide. Where you need it. When you need it."],
           ].map(([title, text]) => (
             <div key={title} className="border-l-4 border-lime pl-4">
